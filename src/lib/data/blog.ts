@@ -226,7 +226,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Getting ready for a Citadel K9s puppy? See who's [available now](/available-puppies), meet [our dogs](/our-dogs), or [get in touch](/contact) and we'll help you prepare for the big day.",
+        text: "Getting ready for a Citadel K9s puppy? Check [current availability and the waiting list](/available-puppies), meet [our dogs](/our-dogs), or [get in touch](/contact) and we'll help you prepare for the big day.",
       },
     ],
   },
@@ -2056,7 +2056,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "An ethical breeder usually costs a little more up front — and saves you far more in vet bills, heartbreak and regret over the years that follow. If you'd like to see how that reflects in real numbers, our [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya) breaks it down, and our [guide to avoiding puppy scams](/blog/avoid-puppy-scams-kenya) covers the outright fraud to watch for. Choose the breeder first, and the right puppy follows — you can [see our available puppies here](/available-puppies).",
+        text: "An ethical breeder usually costs a little more up front — and saves you far more in vet bills, heartbreak and regret over the years that follow. If you'd like to see how that reflects in real numbers, our [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya) breaks it down, and our [guide to avoiding puppy scams](/blog/avoid-puppy-scams-kenya) covers the outright fraud to watch for. Choose the breeder first, and the right puppy follows — you can [check current availability here](/available-puppies).",
       },
     ],
   },
@@ -2145,7 +2145,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're weighing up the cost of each route, our [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya) breaks down what puppies actually sell for and why. And whichever stage you choose, the buyer's fundamentals never change: verify the parents, verify the health records, and never let a single word do the work that a visit should. When you're ready, [see the puppies we have available](/available-puppies).",
+        text: "If you're weighing up the cost of each route, our [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya) breaks down what puppies actually sell for and why. And whichever stage you choose, the buyer's fundamentals never change: verify the parents, verify the health records, and never let a single word do the work that a visit should. When you're ready, [check current availability or join the waiting list](/available-puppies).",
       },
     ],
   },
@@ -2309,11 +2309,17 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "german-shepherd-price-kenya",
     title: "German Shepherd Price in Kenya (2026): What You'll Actually Pay — and Why",
-    metaTitle: "German Shepherd Puppy Price in Kenya (2026 Guide)",
+    metaTitle: "German Shepherd Puppy Price in Kenya (2026): KSh 40K–150K",
     excerpt:
-      "How much is a German Shepherd puppy in Kenya? Prices typically run KSh 40,000–150,000 in 2026. Here's the full breakdown by type, what you should actually pay, and how to avoid cheap, undocumented dogs.",
+      "How much is a German Shepherd puppy in Kenya? KSh 40,000–150,000 for a documented pup in 2026. See the full price table and the red flags behind cheap puppies.",
     category: "Buyer's Guide",
     date: "2026-07-19",
+    updated: "2026-11-29",
+    related: [
+      "cheap-german-shepherd-puppies-kenya",
+      "avoid-puppy-scams-kenya",
+      "choosing-a-german-shepherd-puppy-in-kenya",
+    ],
     readingTime: "7 min read",
     author: "Citadel K9s",
     cover: {
@@ -2416,7 +2422,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "How Citadel K9s prices its puppies" },
       {
         type: "p",
-        text: "We breed a small number of planned long-coat German Shepherd litters in Ruaka, Kiambu County (on the edge of Nairobi), raised inside our household. Every puppy leaves with a vet check, complete vaccination and deworming records, and a direct WhatsApp line to the breeder for the life of the dog. You visit by appointment, [meet the parents](/our-dogs), and judge our standards in person before committing a shilling.",
+        text: "We breed a small number of planned long-coat German Shepherd litters in Ruaka, Kiambu County (on the edge of Nairobi), raised inside our household. Every puppy leaves with a vet check, complete vaccination and deworming records, and a direct WhatsApp line to the breeder for the life of the dog. You visit by appointment, [meet the parents](/our-dogs), and judge our standards in person before committing a shilling. If you're buying in or around the city, our page on [German Shepherd puppies near Nairobi](/german-shepherd-puppies-nairobi) explains visits and collection, and [how we breed as an EAKC-registered kennel](/german-shepherd-breeder-kenya) covers the health testing behind our prices.",
       },
       {
         type: "p",
@@ -2425,17 +2431,22 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "How much is a German Shepherd in Kenyan shillings?" },
       {
         type: "p",
-        text: "A German Shepherd puppy in Kenya typically costs between KSh 15,000 and KSh 150,000, depending entirely on what you're buying. Unpapered classifieds puppies go for KSh 2,500–15,000; documented, vet-checked puppies for KSh 40,000–90,000; and pedigree, EAKC-registered puppies from health-tested parents for KSh 90,000–150,000 and beyond. The price reflects the health work already done and the lineage behind the dog — see the full breakdown in the table above.",
+        text: "A documented German Shepherd puppy in Kenya costs between KSh 40,000 and KSh 150,000 in 2026. Vet-checked, vaccinated puppies with their records handed over sell for KSh 40,000–90,000, and pedigree, EAKC-registered puppies from health-tested parents for KSh 90,000–150,000 and beyond. Below KSh 40,000 you are usually buying without verifiable records: unpapered classifieds puppies are advertised for KSh 2,500–15,000. See the full breakdown in the table above.",
       },
       { type: "h2", text: "What is the lowest price of a German Shepherd puppy in Kenya?" },
       {
         type: "p",
         text: "You'll find German Shepherd puppies advertised for as little as KSh 2,500–5,000 on classifieds sites — but that is almost never a genuine bargain. At that price, nothing has been spent on vet checks, vaccinations, deworming or proper feeding, and the lineage is usually unknown. The apparent saving is simply a bill deferred to your vet: treating parvo in an unvaccinated puppy can cost KSh 15,000–40,000, often more than you paid for the dog. A genuinely healthy, documented puppy starts at around KSh 40,000.",
       },
+      { type: "h2", text: "What's included when you buy a Citadel K9s puppy?" },
+      {
+        type: "p",
+        text: "Every Citadel K9s puppy goes home with a licensed vet's health check, its dated vaccination and deworming records, microchip details and its East African Kennel Club registration paperwork — we breed as EAKC Associate Member #2217. You also get a direct WhatsApp line to the breeder for advice on feeding, training and health for the life of the dog. The price covers all of it; there are no add-ons at collection.",
+      },
       { type: "h2", text: "How much is a good German Shepherd puppy in Kenya?" },
       {
         type: "p",
-        text: "A good German Shepherd puppy — vet-checked, vaccinated, dewormed and with its records handed over — starts at around KSh 40,000. For a pedigree puppy from EAKC-registered, health-tested (hip-scored) parents, expect KSh 90,000–150,000 or more. Citadel K9s puppies come from exactly that pedigree, health-tested tier, and start from around KSh 80,000 with everything included and no surprise add-ons. See our [German Shepherd puppies in Kenya](/german-shepherd-puppies-kenya) for how we breed and what's included, meet [our dogs](/our-dogs), or view the [puppies available now](/available-puppies).",
+        text: "A good German Shepherd puppy — vet-checked, vaccinated, dewormed and with its records handed over — starts at around KSh 40,000. For a pedigree puppy from EAKC-registered, health-tested (hip-scored) parents, expect KSh 90,000–150,000 or more. Citadel K9s puppies come from exactly that pedigree, health-tested tier, and start from around KSh 80,000 with everything included and no surprise add-ons. See our [German Shepherd puppies in Kenya](/german-shepherd-puppies-kenya) for how we breed and what's included, meet [our dogs](/our-dogs), or check [current availability and the waiting list](/available-puppies).",
       },
     ],
   },

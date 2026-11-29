@@ -14,6 +14,7 @@ import { CTASection } from "@/components/sections/CTASection";
 import { ButtonLink } from "@/components/ui/Button";
 import { ArrowRight } from "@/components/ui/Icons";
 import { formatDate } from "@/lib/format";
+import { HAS_AVAILABLE_PUPPIES } from "@/lib/data/puppies";
 
 /**
  * Render inline `[text](/path)` links inside blog paragraphs so posts can
@@ -112,7 +113,17 @@ export default async function BlogPostPage({
   const post = getPost(slug);
   if (!post) notFound();
 
-  const related = BLOG_POSTS.filter((p) => p.slug !== post.slug).slice(0, 3);
+  // Hand-picked articles first, then same-topic ones (a real cluster link),
+  // then the newest others — previously every post showed the same three.
+  const others = BLOG_POSTS.filter((p) => p.slug !== post.slug);
+  const curated = (post.related ?? [])
+    .map((s) => others.find((p) => p.slug === s))
+    .filter((p): p is BlogPost => Boolean(p));
+  const related = [
+    ...curated,
+    ...others.filter((p) => !curated.includes(p) && p.category === post.category),
+    ...others.filter((p) => !curated.includes(p) && p.category !== post.category),
+  ].slice(0, 3);
 
   // Emit FAQPage schema only when the post genuinely reads as a set of
   // questions (2+ answered on the page) — reinforces AI Overviews / rich
@@ -125,9 +136,8 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    // No separate revision date is tracked yet; a post's modified date equals
-    // its published date until it is genuinely revised.
-    dateModified: post.date,
+    // Equals the publish date until the post is genuinely revised (`updated`).
+    dateModified: post.updated ?? post.date,
     ...(post.cover.src
       ? { image: new URL(post.cover.src, SITE.url).toString() }
       : {}),
@@ -171,8 +181,8 @@ export default async function BlogPostPage({
             <div className="flex items-center gap-3 text-xs uppercase tracking-wide2 text-gold/80">
               <span>{post.category}</span>
               <span className="text-bone-faint">·</span>
-              <time dateTime={post.date} className="text-bone-faint">
-                {formatDate(post.date)}
+              <time dateTime={post.updated ?? post.date} className="text-bone-faint">
+                {post.updated ? `Updated ${formatDate(post.updated)}` : formatDate(post.date)}
               </time>
               <span className="text-bone-faint">·</span>
               <span className="text-bone-faint">{post.readingTime}</span>
@@ -266,10 +276,16 @@ export default async function BlogPostPage({
 
           <div className="mt-12 flex flex-col gap-6 rounded-2xl border border-gold/20 bg-ink-800/40 p-6 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-bone">
-              Ready to see who's currently available?
+              {HAS_AVAILABLE_PUPPIES
+                ? "Ready to see who's currently available?"
+                : "No puppies available right now — our next litter goes to the waiting list first."}
             </p>
-            <ButtonLink href="/available-puppies" variant="primary" className="shrink-0">
-              View available puppies
+            <ButtonLink
+              href={HAS_AVAILABLE_PUPPIES ? "/available-puppies" : "/available-puppies#waiting-list"}
+              variant="primary"
+              className="shrink-0"
+            >
+              {HAS_AVAILABLE_PUPPIES ? "View available puppies" : "Join the waiting list"}
               <ArrowRight className="h-4 w-4" />
             </ButtonLink>
           </div>

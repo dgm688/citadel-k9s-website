@@ -10,11 +10,12 @@ import { Reveal } from "@/components/ui/Reveal";
 import { ButtonLink } from "@/components/ui/Button";
 import { ArrowRight } from "@/components/ui/Icons";
 import { BRAND_PILLARS } from "@/lib/site";
+import { PUBLISHED_DOGS } from "@/lib/data/dogs";
 
 export const metadata: Metadata = pageMeta({
-  title: "German Shepherd Breeder in Kenya",
+  title: "German Shepherd Breeder & Kennel in Kenya",
   description:
-    "Citadel K9s is an EAKC-registered German Shepherd breeder in Ruaka, Kiambu, near Nairobi — hip-scored parents, in-home raised puppies, full pedigree and lifetime support. Meet the breeder behind the dogs.",
+    "An EAKC-registered German Shepherd kennel in Ruaka, near Nairobi: hip-scored parents, small planned litters and puppies raised in-home. Meet our dogs.",
   path: "/german-shepherd-breeder-kenya",
 });
 
@@ -191,6 +192,82 @@ export default function GermanShepherdBreederKenyaPage() {
           </div>
         </div>
       </section>
+
+      {/* Breeding dogs — straight from the published dog profiles */}
+      {PUBLISHED_DOGS.length > 0 && (
+        <section className="border-t border-white/5 py-20 lg:py-28">
+          <div className="container-site">
+            <SectionHeading
+              eyebrow="Our breeding dogs"
+              title="The dogs behind every litter."
+              description="Every claim about our dogs comes from their registration and health papers. Meet them in person by appointment."
+            />
+            <div className="mt-12 grid gap-8 md:grid-cols-2">
+              {PUBLISHED_DOGS.map((dog) => (
+                <Link
+                  key={dog.slug}
+                  href={`/our-dogs/${dog.slug}`}
+                  className="group grid gap-6 rounded-3xl border border-white/10 bg-ink-900 p-6 transition-colors hover:border-gold/40 sm:grid-cols-[160px_1fr]"
+                >
+                  <ImageFrame
+                    media={dog.hero}
+                    aspect="aspect-[4/5]"
+                    sizes="(max-width: 640px) 90vw, 160px"
+                    className="rounded-2xl"
+                  />
+                  <div className="flex flex-col gap-3">
+                    <span className="eyebrow">
+                      {dog.role}
+                      {dog.callName ? ` · “${dog.callName}”` : ""}
+                    </span>
+                    <h3 className="text-2xl font-light text-bone group-hover:text-gold">
+                      {dog.name}
+                    </h3>
+                    <p className="text-sm text-bone-muted">
+                      {[dog.color, dog.bloodline].filter(Boolean).join(" · ")}
+                    </p>
+                    {dog.pedigree && (
+                      <p className="text-sm text-bone-muted">
+                        Sire {dog.pedigree.sire} × Dam {dog.pedigree.dam}
+                      </p>
+                    )}
+                    {dog.health && (
+                      <ul className="mt-1 space-y-1 text-sm text-bone-faint">
+                        {dog.health.map((h) => (
+                          <li key={h}>— {h}</li>
+                        ))}
+                      </ul>
+                    )}
+                    <span className="mt-auto inline-flex items-center gap-2 text-sm text-gold">
+                      View {dog.callName ?? dog.name}&apos;s profile
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+            <p className="mt-10 max-w-3xl text-base leading-relaxed text-bone-muted">
+              Our kennel is in Ruaka, on Nairobi&apos;s northern edge, and
+              serious buyers are welcome to visit — see{" "}
+              <Link
+                href="/german-shepherd-puppies-nairobi"
+                className="text-gold underline decoration-gold/30 underline-offset-2 hover:decoration-gold"
+              >
+                visiting us near Nairobi
+              </Link>
+              . For what responsible breeding means for the price of a puppy,
+              read our{" "}
+              <Link
+                href="/blog/german-shepherd-price-kenya"
+                className="text-gold underline decoration-gold/30 underline-offset-2 hover:decoration-gold"
+              >
+                German Shepherd price guide for Kenya
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* FAQ */}
       <section className="border-y border-white/5 bg-ink-800/30 py-20 lg:py-28">

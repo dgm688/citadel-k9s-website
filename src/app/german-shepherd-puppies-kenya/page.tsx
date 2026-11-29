@@ -8,6 +8,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { ButtonLink } from "@/components/ui/Button";
 import { Check, ArrowRight } from "@/components/ui/Icons";
+import { AvailabilityPanel } from "@/components/sections/AvailabilityPanel";
+import { HAS_AVAILABLE_PUPPIES } from "@/lib/data/puppies";
 
 export const metadata: Metadata = pageMeta({
   title: "German Shepherd Puppies in Kenya",
@@ -98,6 +100,8 @@ export default function GermanShepherdPuppiesKenyaPage() {
         ]}
       />
 
+      <AvailabilityPanel whatsappMessage="Hello Citadel K9s, I'd like to ask about your German Shepherd puppies and the next litter." />
+
       {/* Intro */}
       <section className="container-site max-w-3xl py-20 lg:py-28">
         <div className="space-y-5 text-base leading-relaxed text-bone-muted">
@@ -185,8 +189,14 @@ export default function GermanShepherdPuppiesKenyaPage() {
           />
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { label: "See available puppies", href: "/available-puppies" },
+              HAS_AVAILABLE_PUPPIES
+                ? { label: "See available puppies", href: "/available-puppies" }
+                : { label: "Join the puppy waiting list", href: "/available-puppies#waiting-list" },
               { label: "Meet our dogs", href: "/our-dogs" },
+              {
+                label: "Visiting us near Nairobi",
+                href: "/german-shepherd-puppies-nairobi",
+              },
               {
                 label: "German Shepherd price guide for Kenya",
                 href: "/blog/german-shepherd-price-kenya",
@@ -234,8 +244,11 @@ export default function GermanShepherdPuppiesKenyaPage() {
           ))}
         </dl>
         <div className="mt-10">
-          <ButtonLink href="/available-puppies" variant="primary">
-            View available puppies
+          <ButtonLink
+            href={HAS_AVAILABLE_PUPPIES ? "/available-puppies" : "/available-puppies#waiting-list"}
+            variant="primary"
+          >
+            {HAS_AVAILABLE_PUPPIES ? "View available puppies" : "Join the waiting list"}
             <ArrowRight className="h-4 w-4" />
           </ButtonLink>
         </div>

@@ -8,6 +8,7 @@ import { MagneticLink } from "@/components/ui/Magnetic";
 import { WordReveal } from "@/components/ui/WordReveal";
 import { ArrowRight, ArrowUpRight } from "@/components/ui/Icons";
 import { SITE } from "@/lib/site";
+import { HAS_AVAILABLE_PUPPIES } from "@/lib/data/puppies";
 
 const gold = "text-gold-gradient italic";
 const POSTER = "/images/gallery/adult-stack.jpg";
@@ -134,8 +135,11 @@ export function Hero() {
             </motion.p>
 
             <motion.div variants={item} className="flex flex-wrap items-center gap-4">
-              <MagneticLink href="/available-puppies" className="btn btn-primary">
-                View Available Puppy
+              <MagneticLink
+                href={HAS_AVAILABLE_PUPPIES ? "/available-puppies" : "/available-puppies#waiting-list"}
+                className="btn btn-primary"
+              >
+                {HAS_AVAILABLE_PUPPIES ? "View Available Puppies" : "Join the Waiting List"}
                 <ArrowRight className="h-4 w-4" />
               </MagneticLink>
               <ButtonLink href="/about" variant="outline">

@@ -54,6 +54,10 @@ export const PUPPY_TEMPLATE: Puppy = {
 
 export const AVAILABLE_PUPPIES = PUPPIES.filter((p) => p.status === "Available");
 
+/** True only while a real puppy is listed as available. Drives every
+ *  availability-dependent label so the site never implies stock it lacks. */
+export const HAS_AVAILABLE_PUPPIES = AVAILABLE_PUPPIES.length > 0;
+
 export function getPuppy(slug: string): Puppy | undefined {
   return PUPPIES.find((p) => p.slug === slug);
 }

@@ -90,10 +90,15 @@ export interface BlogPost {
   excerpt: string;
   category: string;
   date: string; // ISO
+  /** ISO date of the last substantive revision. Set ONLY when the content
+   *  genuinely changed — drives dateModified, the sitemap and "Updated". */
+  updated?: string;
   readingTime: string;
   author: string;
   cover: Media;
   body: BlogBlock[];
+  /** Hand-picked "Continue reading" slugs, shown before same-topic posts. */
+  related?: string[];
 }
 
 export interface Faq {

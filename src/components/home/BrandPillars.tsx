@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BRAND_PILLARS, TRUST_COMMITMENTS } from "@/lib/site";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { HAS_AVAILABLE_PUPPIES } from "@/lib/data/puppies";
 import {
   Sparkle,
   ShieldCheck,
@@ -90,21 +91,31 @@ export function BrandPillars() {
         {/* CTA tile */}
         <Reveal delay={0.32}>
           <Link
-            href="/available-puppies"
+            href={HAS_AVAILABLE_PUPPIES ? "/available-puppies" : "/available-puppies#waiting-list"}
             className="group relative flex h-full min-h-[240px] flex-col justify-between overflow-hidden rounded-3xl bg-gradient-to-br from-ink-900 to-ink-700 p-8 transition-colors hover:from-ink-800 hover:to-ink-700"
           >
             <div className="flex items-start justify-between">
               <span className="rounded-full border border-gold/30 bg-gold/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-luxe text-gold">
-                Available puppies
+                {HAS_AVAILABLE_PUPPIES ? "Available puppies" : "Next litter"}
               </span>
               <span className="inline-flex size-10 items-center justify-center rounded-full border border-white/10 text-gold transition-all group-hover:rotate-45 group-hover:border-gold/60">
                 <ArrowUpRight className="h-4 w-4" />
               </span>
             </div>
             <h4 className="font-display text-2xl font-light leading-tight text-bone">
-              See who&apos;s
-              <br />
-              looking for a home.
+              {HAS_AVAILABLE_PUPPIES ? (
+                <>
+                  See who&apos;s
+                  <br />
+                  looking for a home.
+                </>
+              ) : (
+                <>
+                  Join the waiting
+                  <br />
+                  list for our next litter.
+                </>
+              )}
             </h4>
           </Link>
         </Reveal>

@@ -36,9 +36,13 @@ export default function AvailablePuppiesPage() {
         ])}
       />
       <PageHero
-        eyebrow="Available Now"
+        eyebrow={puppiesAvailable ? "Available Now" : "Waiting List Open"}
         title="Available Puppies"
-        description="We breed a small number of carefully planned litters. Each puppy below is health-checked, vaccinated on schedule and raised to the Citadel standard."
+        description={
+          puppiesAvailable
+            ? "We breed a small number of carefully planned litters. Each puppy below is health-checked, vaccinated on schedule and raised to the Citadel standard."
+            : "We breed a small number of carefully planned litters, and there are no puppies available right now. Join the waiting list below to hear first about our next litter."
+        }
         crumbs={[{ label: "Home", href: "/" }, { label: "Available Puppies" }]}
       />
 
@@ -75,7 +79,10 @@ export default function AvailablePuppiesPage() {
       </section>
 
       {/* Waiting list */}
-      <section className="border-y border-white/5 bg-ink-800/30 py-20 lg:py-28">
+      <section
+        id="waiting-list"
+        className="scroll-mt-28 border-y border-white/5 bg-ink-800/30 py-20 lg:py-28"
+      >
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.2fr]">
           <SectionHeading
             eyebrow="Reserve Your Place"

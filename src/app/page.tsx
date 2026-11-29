@@ -10,6 +10,7 @@ import { WhyChoose } from "@/components/home/WhyChoose";
 import { TransparencyLedger } from "@/components/home/TransparencyLedger";
 import { CitadelDifference } from "@/components/home/CitadelDifference";
 import { Journey } from "@/components/home/Journey";
+import { BuyerGuides } from "@/components/home/BuyerGuides";
 import { TestimonialsPreview } from "@/components/home/TestimonialsPreview";
 import { InstagramPreview } from "@/components/home/InstagramPreview";
 import { CTASection } from "@/components/sections/CTASection";
@@ -38,6 +39,7 @@ export default function HomePage() {
       <TransparencyLedger />
       <CitadelDifference />
       <Journey />
+      <BuyerGuides />
       {/* Renders only when genuine testimonials exist */}
       <TestimonialsPreview />
       <InstagramPreview />

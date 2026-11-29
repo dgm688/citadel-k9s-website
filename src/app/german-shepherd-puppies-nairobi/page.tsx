@@ -8,16 +8,30 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { ButtonLink } from "@/components/ui/Button";
 import { ArrowRight, MapPin } from "@/components/ui/Icons";
+import { AvailabilityPanel } from "@/components/sections/AvailabilityPanel";
 import { CONTACT } from "@/lib/site";
+import { HAS_AVAILABLE_PUPPIES } from "@/lib/data/puppies";
 
 export const metadata: Metadata = pageMeta({
-  title: "German Shepherd Puppies in Nairobi",
-  description:
-    "German Shepherd puppies near Nairobi from Citadel K9s — based in Ruaka, Kiambu, on the city's northern edge. Visit by appointment, meet the parents, and buy from a registered, health-testing breeder.",
+  title: "German Shepherd Puppies for Sale in Nairobi",
+  description: HAS_AVAILABLE_PUPPIES
+    ? "German Shepherd puppies for sale near Nairobi from an EAKC-registered breeder in Ruaka. Meet the parents first. Puppies from KSh 80,000, available now."
+    : "German Shepherd puppies for sale near Nairobi from an EAKC-registered breeder in Ruaka. Meet the parents first. Pups from KSh 80,000; waiting list open.",
   path: "/german-shepherd-puppies-nairobi",
 });
 
 const faqs = [
+  {
+    question: "Do you have German Shepherd puppies for sale in Nairobi right now?",
+    answer: HAS_AVAILABLE_PUPPIES
+      ? "Yes — our currently available puppies are listed on the available puppies page with their details. Message us on WhatsApp to arrange a video call or a visit by appointment in Ruaka."
+      : "Not at this moment. Our litters are small, planned and reserved quickly, so puppies go to families on our waiting list first. Join the waiting list or message us on WhatsApp and we'll contact you personally about the next litter.",
+  },
+  {
+    question: "How much is a German Shepherd puppy from Citadel K9s?",
+    answer:
+      "Our puppies start from around KSh 80,000. That includes a licensed vet's health check, vaccination and deworming records, microchip details and EAKC registration paperwork, plus breeder support for the life of the dog — with no add-ons at collection.",
+  },
   {
     question: "Where is Citadel K9s located?",
     answer:
@@ -58,13 +72,15 @@ export default function GermanShepherdPuppiesNairobiPage() {
 
       <PageHero
         eyebrow="German Shepherd Puppies · Nairobi"
-        title="German Shepherd Puppies in Nairobi"
+        title="German Shepherd Puppies for Sale in Nairobi"
         description="Citadel K9s is based in Ruaka, Kiambu — on the northern edge of Nairobi. Buying near the city means you can meet the parents, skip risky long-distance transport, and know your breeder is real."
         crumbs={[
           { label: "Home", href: "/" },
           { label: "German Shepherd Puppies in Nairobi" },
         ]}
       />
+
+      <AvailabilityPanel whatsappMessage="Hello Citadel K9s, I'm in Nairobi and I'd like to ask about your German Shepherd puppies and the next litter." />
 
       {/* Intro */}
       <section className="container-site max-w-3xl py-20 lg:py-28">
@@ -153,14 +169,79 @@ export default function GermanShepherdPuppiesNairobiPage() {
         </div>
       </section>
 
+      {/* What's included + how it works */}
+      <section className="border-t border-white/5 py-20 lg:py-28">
+        <div className="container-site grid gap-14 lg:grid-cols-2">
+          <div>
+            <SectionHeading
+              eyebrow="Every puppy"
+              title="What comes home with your puppy"
+            />
+            <ul className="mt-8 space-y-4 text-base leading-relaxed text-bone-muted">
+              {[
+                "A licensed vet's health check before collection",
+                "Dated vaccination and deworming records",
+                "Microchip details",
+                "EAKC registration paperwork — we breed as EAKC Associate Member #2217",
+                "A direct WhatsApp line to the breeder for the life of your dog",
+              ].map((item) => (
+                <li key={item} className="flex gap-3">
+                  <span aria-hidden className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <SectionHeading eyebrow="How it works" title="From enquiry to collection" />
+            <ol className="mt-8 space-y-6">
+              {[
+                {
+                  title: "Enquire",
+                  body: "Message us on WhatsApp or join the waiting list. Tell us about your home and what you're looking for.",
+                },
+                {
+                  title: "Talk it through",
+                  body: "A relaxed conversation — or a live video call — to match temperament, sex and timing to your family.",
+                },
+                {
+                  title: "Visit and reserve",
+                  body: "Meet the puppies and their mother in Ruaka by appointment. A deposit secures your puppy.",
+                },
+                {
+                  title: "Collect",
+                  body: "Take your documented puppy home, with our support long after the sale.",
+                },
+              ].map((step, i) => (
+                <li key={step.title} className="flex gap-5">
+                  <span className="w-9 shrink-0 font-display text-2xl font-light text-gold">
+                    0{i + 1}
+                  </span>
+                  <div>
+                    <h3 className="text-lg font-light text-bone">{step.title}</h3>
+                    <p className="mt-1 text-sm leading-relaxed text-bone-muted">{step.body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
       {/* Links */}
       <section className="border-y border-white/5 bg-ink-800/30 py-20 lg:py-28">
         <div className="container-site">
           <SectionHeading eyebrow="Next steps" title="Keep exploring" />
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { label: "See available puppies", href: "/available-puppies" },
+              HAS_AVAILABLE_PUPPIES
+                ? { label: "See available puppies", href: "/available-puppies" }
+                : { label: "Join the puppy waiting list", href: "/available-puppies#waiting-list" },
               { label: "Meet our dogs", href: "/our-dogs" },
+              {
+                label: "About us as a German Shepherd breeder",
+                href: "/german-shepherd-breeder-kenya",
+              },
               {
                 label: "German Shepherd puppies in Kenya",
                 href: "/german-shepherd-puppies-kenya",
@@ -170,7 +251,7 @@ export default function GermanShepherdPuppiesNairobiPage() {
                 href: "/blog/german-shepherd-puppies-east-africa",
               },
               {
-                label: "German Shepherd price guide",
+                label: "What a German Shepherd puppy costs in Kenya",
                 href: "/blog/german-shepherd-price-kenya",
               },
               { label: "Contact Citadel K9s", href: "/contact" },
