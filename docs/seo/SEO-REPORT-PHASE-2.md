@@ -1,7 +1,7 @@
 # SEO Phase 2 report — price policy, controlled growth, measurement
 
 Built 29 Nov 2026 on top of the 29 Nov implementation (commit `adaecd9`).
-**Not deployed** — awaiting owner approval. Change log: `docs/seo/CHANGELOG.md`.
+**Deployed 2026-11-29** (owner approved). Change log: `docs/seo/CHANGELOG.md`.
 Baseline: 231 clicks · 13,249 impressions · 1.74% CTR · position 7.89
 (27 Aug – 26 Nov 2026).
 
