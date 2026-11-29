@@ -129,7 +129,7 @@ to 27 Dec).
    queries whose answer is a number. Without figures, Google's AI Overviews and
    featured snippets may cite competitors that publish ranges. The article keeps
    its structure, URL and value explanations to limit the loss, and the policy
-   is the owner's call. Watch it first at D + 28. A middle path, if the drop is
+   is the owner's call. Watch it first on 27 Dec 2026. A middle path, if the drop is
    large: describe classifieds market prices (not ours) — that is a decision for
    the owner, not something to do quietly.
 2. The Nairobi title test's window restarts at deploy because its description
@@ -144,7 +144,7 @@ to 27 Dec).
 1. Owner approves → merge and deploy; fill in "D" in `CHANGELOG.md`; request
    indexing for the price article, Nairobi page, Kenya hub, colours, sable and
    Boerboel posts.
-2. 27 Dec: read the homepage and breeder title tests. D + 28: read everything
+2. 27 Dec: read the homepage and breeder title tests. 27 Dec is also when to read everything
    else in the Phase 2 table.
 3. Ears post next (page 2, answer-first already) — consider a title test once
    the current windows close.
