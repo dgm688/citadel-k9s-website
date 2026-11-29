@@ -44,7 +44,7 @@ export const FAQS: Faq[] = [
     category: "Buying a Puppy",
     question: "How much does a German Shepherd puppy cost in Kenya?",
     answer:
-      "Price depends on lineage, registration and the rearing that has gone into the litter. We quote clearly on enquiry and the price includes the vet check, microchip, deworming, vaccination record and EAKC registration paperwork — there are no surprise add-ons. Be cautious of prices that look too good to be true; they usually are.",
+      "Price depends on lineage, registration and the rearing that has gone into the litter. We quote each puppy individually on enquiry, and the price includes the vet check, microchip, deworming, vaccination record and EAKC registration paperwork — there are no surprise add-ons. Be cautious of prices that look too good to be true; they usually are.",
   },
 
   // ── Health & rearing ──
@@ -86,7 +86,7 @@ export const FAQS: Faq[] = [
     category: "About the Breed",
     question: "How much is a German Shepherd puppy in Kenya?",
     answer:
-      "A healthy, purebred German Shepherd puppy from a documented breeder typically costs between KSh 40,000 and KSh 150,000 in 2026, depending on pedigree, health testing, coat and lineage. Puppies advertised below KSh 15,000 are usually unpapered, with no verifiable health or pedigree — which is where most buyers get burned.",
+      "It depends on what has gone into the puppy: pedigree and EAKC registration, health-tested parents, vaccinations, deworming, a vet check and how the litter was raised. Documented puppies cost considerably more than unpapered classifieds puppies, which usually come with no verifiable health or pedigree — and that is where most buyers get burned. Our German Shepherd price guide explains what drives the price. Contact Citadel K9s for individual puppy pricing and availability.",
   },
   {
     category: "About the Breed",

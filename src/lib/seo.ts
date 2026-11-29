@@ -125,7 +125,8 @@ export function organizationJsonLd() {
     ],
     // NOTE: no site-wide `makesOffer`/Offer node here. A bare Offer without a
     // price trips Google's Product-snippet "invalid item" validator on every
-    // page. Real Offers live only on puppy detail pages (with a real price).
+    // page. Puppy prices are never published (owner policy), so no Offer
+    // markup exists anywhere on the site.
   };
 }
 

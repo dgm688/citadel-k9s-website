@@ -71,6 +71,41 @@ export default function OurDogsPage() {
               </div>
             </section>
           )}
+
+          {/* More dogs exist than are published — say so honestly, and show
+              the standard a profile must meet before it goes live. */}
+          <section className="container-site pb-24 lg:pb-32">
+            <div className="grid gap-10 rounded-3xl border border-gold/20 bg-ink-800/40 p-8 lg:grid-cols-[1fr_1.1fr] lg:p-12">
+              <SectionHeading
+                eyebrow="More profiles in preparation"
+                title="Published only when they're documented."
+                description="We'd rather publish nothing than publish filler. Each of our dogs goes live here once its profile meets this standard — until then, you're welcome to meet them in person."
+              />
+              <div className="flex flex-col gap-6">
+                <ul className="grid gap-3">
+                  {profileStandards.map((s) => (
+                    <li key={s} className="flex items-start gap-3 text-sm text-bone">
+                      <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-gold/30 text-gold">
+                        <Check className="h-3.5 w-3.5" />
+                      </span>
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={whatsappLink(
+                    "Hello Citadel K9s, I'd like to see your dogs — could we arrange a visit or video call?",
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary self-start"
+                >
+                  <WhatsApp className="h-4 w-4" />
+                  Arrange a visit or video call
+                </a>
+              </div>
+            </div>
+          </section>
         </>
       ) : (
         <section className="container-site py-20 lg:py-28">

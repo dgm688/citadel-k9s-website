@@ -39,6 +39,7 @@ export function CTASection({
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"
+              data-cta="cta-section"
             >
               <WhatsApp className="h-4 w-4" />
               Chat on WhatsApp

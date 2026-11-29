@@ -15,8 +15,8 @@ import { HAS_AVAILABLE_PUPPIES } from "@/lib/data/puppies";
 export const metadata: Metadata = pageMeta({
   title: "German Shepherd Puppies for Sale in Nairobi",
   description: HAS_AVAILABLE_PUPPIES
-    ? "German Shepherd puppies for sale near Nairobi from an EAKC-registered breeder in Ruaka. Meet the parents first. Puppies from KSh 80,000, available now."
-    : "German Shepherd puppies for sale near Nairobi from an EAKC-registered breeder in Ruaka. Meet the parents first. Pups from KSh 80,000; waiting list open.",
+    ? "German Shepherd puppies for sale near Nairobi from an EAKC-registered breeder in Ruaka. Meet the parents first. Puppies available now — enquire on WhatsApp."
+    : "German Shepherd puppies for sale near Nairobi from an EAKC-registered breeder in Ruaka. Meet the parents first. Waiting list open — enquire on WhatsApp.",
   path: "/german-shepherd-puppies-nairobi",
 });
 
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "How much is a German Shepherd puppy from Citadel K9s?",
     answer:
-      "Our puppies start from around KSh 80,000. That includes a licensed vet's health check, vaccination and deworming records, microchip details and EAKC registration paperwork, plus breeder support for the life of the dog — with no add-ons at collection.",
+      "Contact Citadel K9s for individual puppy pricing and availability. Every puppy's price includes a licensed vet's health check, vaccination and deworming records, microchip details and EAKC registration paperwork, plus breeder support for the life of the dog — with no add-ons at collection.",
   },
   {
     question: "Where is Citadel K9s located?",
@@ -50,7 +50,7 @@ const faqs = [
   {
     question: "How much do German Shepherd puppies cost in Nairobi?",
     answer:
-      "A healthy, documented purebred German Shepherd puppy typically costs between KSh 40,000 and KSh 150,000 depending on pedigree, health testing and coat. Our German Shepherd price guide for Kenya explains exactly what you should expect to pay and why.",
+      "Price depends on pedigree, health testing, coat and how the puppy was raised — documented puppies from health-tested parents cost more than unpapered classifieds puppies because that work has already been done. Our German Shepherd price guide for Kenya explains what drives the price. Contact Citadel K9s for individual puppy pricing and availability.",
   },
 ];
 

@@ -371,6 +371,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "German Shepherds come in far more colours than most people realise — from the classic black-and-tan to rare sable, solid black, grey and white. Here's every coat colour explained, and why colour is the last thing that should decide your choice.",
     category: "Buyer's Guide",
     date: "2026-10-22",
+    updated: "2026-11-29",
     readingTime: "7 min read",
     author: "Citadel K9s",
     cover: {
@@ -386,6 +387,26 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "p",
         text: "Because some colours are rare, they attract attention and higher prices — and, unfortunately, the occasional dishonest seller. Here's a clear, honest guide to every German Shepherd colour, so you know exactly what you're looking at before you buy.",
+      },
+      { type: "h2", text: "German Shepherd colour names at a glance" },
+      {
+        type: "table",
+        headers: ["Colour", "What it looks like", "How common", "Breed standard (show ring)"],
+        rows: [
+          ["Black and tan", "Black saddle over a tan body", "Most common", "Accepted"],
+          ["Black and red", "Black saddle over a richer red body", "Common", "Accepted"],
+          ["Sable", "Banded hairs give a grey or golden overlay that shifts in the light", "Common, especially in working lines", "Accepted"],
+          ["Solid black", "Entirely black, caused by a recessive gene", "Rare", "Accepted"],
+          ["Bi-colour", "Almost fully black, faint tan on the feet and under the tail", "Uncommon", "Accepted"],
+          ["Grey (silver, wolf-grey)", "A uniform grey", "Uncommon", "Accepted"],
+          ["Liver", "Brown in place of black, with a brown nose", "Uncommon", "Not accepted"],
+          ["Blue", "A dilution that turns black to a steely grey-blue", "Uncommon", "Not accepted"],
+          ["White", "All white — not albino", "Rare", "Not accepted"],
+        ],
+      },
+      {
+        type: "note",
+        text: "Every colour in this table is a purebred German Shepherd. Colours outside the breed standard are excluded from the show ring — not from being a sound, healthy companion.",
       },
       { type: "h2", text: "The common German Shepherd colours" },
       {
@@ -549,7 +570,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "How much is an Alsatian puppy in Kenya?" },
       {
         type: "p",
-        text: "Exactly the same as a German Shepherd puppy — because they are the same breed. A healthy, documented purebred typically costs between KSh 40,000 and KSh 150,000, depending on pedigree, health testing and coat. A very cheap “Alsatian” is subject to the same warnings as a very cheap German Shepherd. Our [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya) breaks down every price band, and our guide on [cheap German Shepherd puppies](/blog/cheap-german-shepherd-puppies-kenya) explains why the lowest price is the biggest risk.",
+        text: "Exactly the same as a German Shepherd puppy — because they are the same breed. Its price depends on the same things — pedigree, health testing, coat and how the puppy was raised — so contact the breeder for individual puppy pricing and availability. A very cheap “Alsatian” is subject to the same warnings as a very cheap German Shepherd. Our [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya) explains what drives the price, and our guide on [cheap German Shepherd puppies](/blog/cheap-german-shepherd-puppies-kenya) explains why the lowest price is the biggest risk.",
       },
       { type: "h2", text: "Buying an Alsatian (German Shepherd) puppy the right way" },
       {
@@ -584,7 +605,7 @@ export const BLOG_POSTS: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "Are cheap German Shepherd puppies in Kenya a bargain? Almost never. A puppy priced far below the market — often the KSh 2,500 to 15,000 you see on classifieds — usually means no health testing, no proper vaccinations, unknown or mixed parentage, and no breeder support. The low price is the bait; the real cost shows up later in vet bills, behaviour problems and heartbreak, and a dog that often isn't what you were promised.",
+        text: "Are cheap German Shepherd puppies in Kenya a bargain? Almost never. A puppy priced far below the market — the rock-bottom prices you see on classifieds — usually means no health testing, no proper vaccinations, unknown or mixed parentage, and no breeder support. The low price is the bait; the real cost shows up later in vet bills, behaviour problems and heartbreak, and a dog that often isn't what you were promised.",
       },
       {
         type: "p",
@@ -608,7 +629,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "How much should you actually pay?" },
       {
         type: "p",
-        text: "A healthy, documented purebred German Shepherd puppy from a registered breeder typically costs between KSh 40,000 and KSh 150,000, depending on pedigree, health testing and coat. That's not an arbitrary premium — it's what proper breeding actually costs. Our full [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya) breaks down every price band and exactly what should be included at each.",
+        text: "A healthy, documented purebred German Shepherd puppy from a registered breeder costs considerably more than a classifieds puppy, and the price depends on pedigree, health testing and coat. That's not an arbitrary premium — it's what proper breeding actually costs. Our full [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya) explains what drives the price and exactly what should be included.",
       },
       { type: "h2", text: "How do you spot a cheap-puppy trap?" },
       {
@@ -618,7 +639,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "Is there a safe way to buy affordably?" },
       {
         type: "p",
-        text: "Yes — just not by chasing the cheapest advert. Buy from a registered breeder, ask honestly about pet-quality puppies or a waiting list, and judge value by what's included rather than the sticker price alone. A fairly priced, health-tested puppy from parents you've met is the genuine bargain; the KSh 3,000 “bargain” rarely is. Spend a little more at the start and you usually spend far less — in money and in worry — for the next decade.",
+        text: "Yes — just not by chasing the cheapest advert. Buy from a registered breeder, ask honestly about pet-quality puppies or a waiting list, and judge value by what's included rather than the sticker price alone. A fairly priced, health-tested puppy from parents you've met is the genuine bargain; the rock-bottom “bargain” rarely is. Spend a little more at the start and you usually spend far less — in money and in worry — for the next decade.",
       },
       {
         type: "note",
@@ -1074,7 +1095,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "german-shepherd-vs-boerboel-kenya",
     title: "German Shepherd vs Boerboel in Kenya: Which Guard Dog Is Right for You?",
-    metaTitle: "German Shepherd vs Boerboel (Kenya Guide)",
+    metaTitle: "Boerboel vs German Shepherd: Which Is Right for You?",
     excerpt:
       "German Shepherd or Boerboel? Both are popular guard dogs in Kenya, but they suit very different owners. Here's an honest comparison of size, temperament, trainability and family life to help you choose.",
     category: "Buyer's Guide",
@@ -1193,7 +1214,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "sable-german-shepherd-kenya",
     title: "Sable German Shepherds in Kenya: Colour, Genetics & What to Know",
-    metaTitle: "Sable German Shepherd in Kenya (Colour Guide)",
+    metaTitle: "Sable German Shepherd: Colour, Genetics & Types",
     excerpt:
       "The sable German Shepherd — the classic wolf-like colour of the original working dogs — is drawing growing interest in Kenya. Here's what sable actually is, the genetics, the types, and what it means for temperament and price.",
     category: "Buyer's Guide",
@@ -1419,7 +1440,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Solid Black German Shepherds in Kenya: The Complete Buyer's Guide",
     metaTitle: "Solid Black German Shepherd in Kenya (Price & Buyer's Guide)",
     excerpt:
-      "The solid black German Shepherd is the rarest and most striking colour in the breed — and demand in Kenya is rising fast. Here's the genetics behind it, what it should cost, the scams to avoid, and how to find a genuine one.",
+      "The solid black German Shepherd is the rarest and most striking colour in the breed — and demand in Kenya is rising fast. Here's the genetics behind it, what drives its price, the scams to avoid, and how to find a genuine one.",
     category: "Buyer's Guide",
     date: "2026-08-31",
     readingTime: "9 min read",
@@ -1432,7 +1453,7 @@ export const BLOG_POSTS: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "Few dogs turn heads like a solid black German Shepherd. All-black, from nose to tail, with the same noble build and intelligent eyes as any Shepherd — it is the rarest colour the breed comes in, and in Kenya it has quietly become one of the most sought-after dogs a family can own. If you have been searching for an all-black German Shepherd and want to buy one without being misled, this guide covers everything that matters: what actually makes a Shepherd solid black, whether they are purebred, what they should cost in Kenya, the specific scams to watch for, and how to find a genuine one from lines you can trust.",
+        text: "Few dogs turn heads like a solid black German Shepherd. All-black, from nose to tail, with the same noble build and intelligent eyes as any Shepherd — it is the rarest colour the breed comes in, and in Kenya it has quietly become one of the most sought-after dogs a family can own. If you have been searching for an all-black German Shepherd and want to buy one without being misled, this guide covers everything that matters: what actually makes a Shepherd solid black, whether they are purebred, what drives their price in Kenya, the specific scams to watch for, and how to find a genuine one from lines you can trust.",
       },
       { type: "h2", text: "What makes a German Shepherd solid black?" },
       {
@@ -1498,7 +1519,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "How much does a solid black German Shepherd cost in Kenya?" },
       {
         type: "p",
-        text: "Because they are rare, solid black German Shepherds usually sit at the upper end of the price range for the breed in Kenya. But colour alone should never be the whole reason for a price — what you are really paying for is health-tested parents, a verifiable pedigree, vaccinations, deworming and the breeder's support for the life of the dog. A solid black pup with none of that behind it is not a bargain; it is a gamble. For a full breakdown of what German Shepherd puppies actually cost here and what should be included, read our [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya).",
+        text: "Because they are rare, solid black German Shepherds usually sit at the upper end of the price range for the breed in Kenya. But colour alone should never be the whole reason for a price — what you are really paying for is health-tested parents, a verifiable pedigree, vaccinations, deworming and the breeder's support for the life of the dog. A solid black pup with none of that behind it is not a bargain; it is a gamble. For what drives German Shepherd puppy prices here and what should be included, read our [German Shepherd price guide for Kenya](/blog/german-shepherd-price-kenya).",
       },
       { type: "h2", text: "The solid-black scams to watch for" },
       {
@@ -2308,10 +2329,10 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "german-shepherd-price-kenya",
-    title: "German Shepherd Price in Kenya (2026): What You'll Actually Pay — and Why",
-    metaTitle: "German Shepherd Puppy Price in Kenya (2026): KSh 40K–150K",
+    title: "German Shepherd Price in Kenya (2026): What You're Really Paying For",
+    metaTitle: "German Shepherd Puppy Price in Kenya (2026 Guide)",
     excerpt:
-      "How much is a German Shepherd puppy in Kenya? KSh 40,000–150,000 for a documented pup in 2026. See the full price table and the red flags behind cheap puppies.",
+      "How much is a German Shepherd puppy in Kenya? What really drives the price — pedigree, health testing, records — and the red flags behind cheap puppies.",
     category: "Buyer's Guide",
     date: "2026-07-19",
     updated: "2026-11-29",
@@ -2330,46 +2351,46 @@ export const BLOG_POSTS: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "If you've searched for a German Shepherd in Kenya, you've seen prices from KSh 2,500 on classifieds sites to KSh 150,000 and beyond from established kennels. That gap confuses buyers — and it's exactly where people get burned. If a rock-bottom price has caught your eye, read first why [cheap German Shepherd puppies are usually the biggest risk](/blog/cheap-german-shepherd-puppies-kenya).",
+        text: "If you've searched for a German Shepherd in Kenya, you've seen asking prices that vary enormously — from rock-bottom classifieds adverts to established, registered kennels. That gap confuses buyers, and it's exactly where people get burned. If a very low price has caught your eye, read first why [cheap German Shepherd puppies are usually the biggest risk](/blog/cheap-german-shepherd-puppies-kenya).",
       },
       {
         type: "p",
-        text: "This guide explains what German Shepherds actually cost in Kenya in 2026, why the range is so wide, and how to work out what a fair price is for the dog in front of you. We're a breeder, so we have a perspective — but everything here is something you can verify yourself.",
+        text: "This guide explains what a German Shepherd puppy's price in Kenya actually reflects, why prices vary so widely, and how to judge whether the price you're quoted is fair for the dog in front of you. We're a breeder, so we have a perspective — but everything here is something you can verify yourself.",
       },
       { type: "h2", text: "How much is a German Shepherd puppy in Kenya?" },
       {
         type: "p",
-        text: "A healthy, purebred German Shepherd puppy — also known as an Alsatian in Kenya — from a documented breeder typically costs between KSh 40,000 and KSh 150,000 in Kenya in 2026, depending on pedigree, health testing, coat type and lineage. Puppies advertised below KSh 15,000 are usually unpapered, with no verifiable health records or pedigree — which is where most buyers get burned.",
+        text: "There is no single price for a German Shepherd puppy — also known as an Alsatian — in Kenya. What you pay depends on what has gone into the puppy before it reaches you: pedigree and East African Kennel Club registration, health-tested (hip-scored) parents, vaccinations, deworming and a vet check, and how the litter was raised. Documented puppies from health-tested parents cost considerably more than unpapered classifieds puppies, because that work has already been done and paid for. Contact Citadel K9s for individual puppy pricing and availability.",
       },
       {
         type: "table",
-        headers: ["What you're buying", "Typical price (KSh)", "What you're really getting"],
+        headers: ["What you're buying", "Relative price", "What you're really getting"],
         rows: [
           [
             "Unpapered \"German Shepherd\" from a classifieds listing",
-            "2,500 – 15,000",
+            "Lowest",
             "Often mixed lineage, no health records, no vaccination proof, seller unreachable after sale",
           ],
           [
             "Purebred-type puppy, basic vaccination, no pedigree",
-            "15,000 – 40,000",
+            "Low to moderate",
             "May be purebred, but no verifiable lineage; health history depends entirely on the seller's word",
           ],
           [
             "Documented purebred: vet-checked, vaccinated, dewormed, records handed over",
-            "40,000 – 90,000",
+            "Moderate to high",
             "Verifiable health work, parents you can meet, a breeder who answers the phone after payment",
           ],
           [
             "Pedigree/registered lines, planned breeding, health-tested parents",
-            "90,000 – 150,000+",
+            "Highest",
             "Predictable structure and temperament, lineage on paper, lifetime breeder support",
           ],
         ],
       },
       {
         type: "note",
-        text: "Ranges are indicative of the open market in mid-2026, based on what we see as breeders in and around Nairobi. Individual dogs vary with coat, sex and demand — long coats and rare pigmentation command more, and the rarest of all, the [solid black German Shepherd](/blog/solid-black-german-shepherd-kenya), sits right at the top end.",
+        text: "The tiers describe the open market as we see it as breeders in and around Nairobi. Individual dogs vary with coat, sex and demand — long coats and rare pigmentation command more, and the rarest of all, the [solid black German Shepherd](/blog/solid-black-german-shepherd-kenya), sits at the top end.",
       },
       {
         type: "p",
@@ -2378,7 +2399,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "Why the cheap puppy usually costs more" },
       {
         type: "p",
-        text: "A KSh 5,000 puppy is not a bargain. It's a deferred bill. Parvo treatment for an unvaccinated puppy runs KSh 15,000–40,000 at a Nairobi vet — often more than you paid for the dog, with no guarantee it survives. A full vaccination and deworming course you'll have to complete yourself is another KSh 8,000–15,000.",
+        text: "A rock-bottom puppy is not a bargain. It's a deferred bill. Parvo treatment for an unvaccinated puppy runs KSh 15,000–40,000 at a Nairobi vet — often more than the puppy cost, with no guarantee it survives. A full vaccination and deworming course you'll have to complete yourself is another KSh 8,000–15,000.",
       },
       {
         type: "p",
@@ -2386,7 +2407,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "When a documented puppy costs KSh 60,000 more than a classifieds puppy, a large part of that difference is health work already done and risk already removed — not margin.",
+        text: "When a documented puppy costs more than a classifieds puppy, a large part of that difference is health work already done and risk already removed — not margin.",
       },
       { type: "h2", text: "What actually drives a fair price" },
       {
@@ -2408,7 +2429,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "And the biggest one: a price far below market. Nobody vet-checks, vaccinates, deworms and properly feeds a litter for eight weeks and then sells at KSh 5,000. The maths doesn't work — something was skipped.",
+        text: "And the biggest one: a price far below everyone else's. Nobody vet-checks, vaccinates, deworms and properly feeds a litter for eight weeks and then sells at a giveaway price. The maths doesn't work — something was skipped.",
       },
       { type: "h2", text: "Questions to ask any breeder (including us)" },
       {
@@ -2426,17 +2447,17 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "That work has a cost, and our pricing reflects it. We'd rather explain a fair price than justify a cheap one. Every enquiry is answered personally — including \"is this breed right for me at all?\"",
+        text: "That work has a cost, and our pricing reflects it. We price each puppy individually and explain exactly what's included, and we'd rather explain a fair price than justify a cheap one. Every enquiry is answered personally — including \"is this breed right for me at all?\"",
       },
-      { type: "h2", text: "How much is a German Shepherd in Kenyan shillings?" },
+      { type: "h2", text: "Why doesn't Citadel K9s publish puppy prices?" },
       {
         type: "p",
-        text: "A documented German Shepherd puppy in Kenya costs between KSh 40,000 and KSh 150,000 in 2026. Vet-checked, vaccinated puppies with their records handed over sell for KSh 40,000–90,000, and pedigree, EAKC-registered puppies from health-tested parents for KSh 90,000–150,000 and beyond. Below KSh 40,000 you are usually buying without verifiable records: unpapered classifieds puppies are advertised for KSh 2,500–15,000. See the full breakdown in the table above.",
+        text: "Because a fair price depends on the individual puppy and litter — its pedigree, the health testing behind its parents, its coat and the work that has gone into raising it — a single published figure would mislead more buyers than it helps. We'd rather talk you through a specific puppy, show you its parents and records, and quote clearly. Contact Citadel K9s for individual puppy pricing and availability.",
       },
       { type: "h2", text: "What is the lowest price of a German Shepherd puppy in Kenya?" },
       {
         type: "p",
-        text: "You'll find German Shepherd puppies advertised for as little as KSh 2,500–5,000 on classifieds sites — but that is almost never a genuine bargain. At that price, nothing has been spent on vet checks, vaccinations, deworming or proper feeding, and the lineage is usually unknown. The apparent saving is simply a bill deferred to your vet: treating parvo in an unvaccinated puppy can cost KSh 15,000–40,000, often more than you paid for the dog. A genuinely healthy, documented puppy starts at around KSh 40,000.",
+        text: "The lowest prices are on classifieds sites, where German Shepherd puppies are often advertised for a fraction of what a documented breeder charges — but that is almost never a genuine bargain. At those prices, nothing has been spent on vet checks, vaccinations, deworming or proper feeding, and the lineage is usually unknown. The apparent saving is simply a bill deferred to your vet: treating parvo in an unvaccinated puppy can cost KSh 15,000–40,000, often more than the puppy cost.",
       },
       { type: "h2", text: "What's included when you buy a Citadel K9s puppy?" },
       {
@@ -2446,7 +2467,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "How much is a good German Shepherd puppy in Kenya?" },
       {
         type: "p",
-        text: "A good German Shepherd puppy — vet-checked, vaccinated, dewormed and with its records handed over — starts at around KSh 40,000. For a pedigree puppy from EAKC-registered, health-tested (hip-scored) parents, expect KSh 90,000–150,000 or more. Citadel K9s puppies come from exactly that pedigree, health-tested tier, and start from around KSh 80,000 with everything included and no surprise add-ons. See our [German Shepherd puppies in Kenya](/german-shepherd-puppies-kenya) for how we breed and what's included, meet [our dogs](/our-dogs), or check [current availability and the waiting list](/available-puppies).",
+        text: "A good German Shepherd puppy — vet-checked, vaccinated, dewormed and with its records handed over — costs more than an unpapered one, and a pedigree puppy from EAKC-registered, health-tested (hip-scored) parents sits at the top of the market. Citadel K9s puppies come from exactly that pedigree, health-tested tier, with everything included and no surprise add-ons. Contact Citadel K9s for individual puppy pricing and availability. See our [German Shepherd puppies in Kenya](/german-shepherd-puppies-kenya) for how we breed, meet [our dogs](/our-dogs), or check [current availability and the waiting list](/available-puppies).",
       },
     ],
   },

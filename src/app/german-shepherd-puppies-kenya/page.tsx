@@ -18,31 +18,49 @@ export const metadata: Metadata = pageMeta({
   path: "/german-shepherd-puppies-kenya",
 });
 
-const included = [
-  "EAKC registration paperwork and pedigree",
-  "Microchip, registered to you",
-  "Veterinary health check before collection",
-  "Deworming and vaccination records, up to date",
-  "A settling-in and feeding guide",
-  "A direct WhatsApp line to the breeder — for life",
+/** Checks any buyer can verify with any breeder — each answered with what we do. */
+const breederChecks = [
+  {
+    check: "Can you meet the mother?",
+    answer: "Visit by appointment in Ruaka, or see the dogs on a live video call before any payment.",
+  },
+  {
+    check: "Are the dogs registered?",
+    answer: "Our dogs are EAKC registered — we breed as EAKC Associate Member #2217 — and every puppy leaves with its registration paperwork.",
+  },
+  {
+    check: "Are the parents health-tested?",
+    answer: "Our breeding dogs are hip scored under the EAKC / KESCAVA scheme and microchipped.",
+  },
+  {
+    check: "Will you get written records?",
+    answer: "A vet health check, dated vaccination and deworming records and microchip details, handed over at collection.",
+  },
+  {
+    check: "Will the breeder still answer in month six?",
+    answer: "A direct WhatsApp line to the breeder for advice on feeding, training and health for the life of the dog.",
+  },
 ];
 
-const steps = [
+/** Two kinds of buyer, one breeding standard — what each should ask for. */
+const buyerTypes = [
   {
-    title: "Enquire",
-    body: "Message us on WhatsApp and tell us about your home and what you're looking for. Every enquiry is answered personally by the breeder.",
+    eyebrow: "For families",
+    title: "A steady companion and guardian",
+    body: "You want a confident, affectionate dog that is safe with children and settles into your routine. Ask us about temperament, early socialisation and how each puppy has been raised in our household — that is where we focus the match for a family home.",
+    links: [
+      { label: "Choosing the right puppy", href: "/blog/choosing-a-german-shepherd-puppy-in-kenya" },
+      { label: "Male or female?", href: "/blog/male-or-female-german-shepherd-kenya" },
+    ],
   },
   {
-    title: "Visit or video call",
-    body: "See the puppies and their mother in person by appointment, or on a live video call — before any payment is discussed.",
-  },
-  {
-    title: "Reserve",
-    body: "A deposit reserves a specific puppy once you've chosen; the balance is settled at collection. We explain every step before you commit.",
-  },
-  {
-    title: "Collection & support",
-    body: "Your puppy goes home fully documented, and we stay a phone call away for the life of your dog.",
+    eyebrow: "For show-line enthusiasts",
+    title: "Structure, pedigree and the breed standard",
+    body: "You care about conformation, lineage and the breed standard. Ask to see the registration papers and hip scores behind a litter and talk through the lines openly — we show you what is documented and never claim titles or results we cannot evidence.",
+    links: [
+      { label: "Working line vs show line", href: "/blog/working-line-vs-show-line-german-shepherds" },
+      { label: "EAKC registration explained", href: "/blog/eakc-registration-german-shepherd-kenya" },
+    ],
   },
 ];
 
@@ -50,7 +68,7 @@ const faqs = [
   {
     question: "How much is a German Shepherd puppy in Kenya?",
     answer:
-      "A healthy, purebred German Shepherd puppy from a documented breeder typically costs between KSh 40,000 and KSh 150,000 in Kenya, depending on pedigree, health testing, coat and lineage. Puppies advertised below KSh 15,000 are usually unpapered, with no verifiable health or pedigree.",
+      "It depends on what has gone into the puppy — pedigree and EAKC registration, health-tested parents, vaccinations, deworming, a vet check and how the litter was raised. Unpapered classifieds puppies are cheaper because that work usually hasn't been done. Contact Citadel K9s for individual puppy pricing and availability.",
   },
   {
     question: "Do you have German Shepherd puppies available now?",
@@ -130,52 +148,121 @@ export default function GermanShepherdPuppiesKenyaPage() {
         </div>
       </section>
 
-      {/* What's included */}
+      {/* Choosing a breeder — national buying intent */}
       <section className="border-y border-white/5 bg-ink-800/30 py-20 lg:py-28">
         <div className="container-site">
           <SectionHeading
-            eyebrow="What you take home"
-            title="Every Citadel puppy comes fully documented."
-            description="No vague promises — what we've done is written down and handed over."
+            eyebrow="Before you choose"
+            title="Five checks for any German Shepherd breeder in Kenya."
+            description="Ask every breeder these questions — including us. Here is how we answer them."
           />
-          <div className="mt-12 grid gap-4 sm:grid-cols-2">
-            {included.map((item, i) => (
+          <div className="mt-12 grid gap-4 md:grid-cols-2">
+            {breederChecks.map((item, i) => (
               <Reveal
-                key={item}
+                key={item.check}
                 delay={i * 0.05}
-                className="flex items-start gap-3 rounded-2xl border border-white/5 bg-ink-900 p-5 text-bone"
+                className="flex items-start gap-3 rounded-2xl border border-white/5 bg-ink-900 p-5"
               >
                 <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-gold/30 text-gold">
                   <Check className="h-3.5 w-3.5" />
                 </span>
-                <span className="text-sm leading-relaxed">{item}</span>
+                <span className="flex flex-col gap-1">
+                  <span className="text-bone">{item.check}</span>
+                  <span className="text-sm leading-relaxed text-bone-muted">{item.answer}</span>
+                </span>
               </Reveal>
             ))}
           </div>
+          <p className="mt-10 max-w-3xl text-base leading-relaxed text-bone-muted">
+            For the full picture, read our guides to{" "}
+            <Link
+              href="/blog/how-to-choose-an-ethical-german-shepherd-breeder-kenya"
+              className="text-gold underline decoration-gold/30 underline-offset-2 hover:decoration-gold"
+            >
+              choosing an ethical breeder in Kenya
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/blog/avoid-puppy-scams-kenya"
+              className="text-gold underline decoration-gold/30 underline-offset-2 hover:decoration-gold"
+            >
+              avoiding puppy scams
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
-      {/* How to reserve */}
+      {/* Puppy selection — family companions and show-line enthusiasts */}
       <section className="container-site py-20 lg:py-28">
         <SectionHeading
-          eyebrow="The process"
-          title="How to reserve a puppy"
-          description="Simple, transparent, and always personal. No pressure, no rushed deposits."
+          eyebrow="Choosing your puppy"
+          title="Family companion or show-line enthusiast?"
+          description="We breed to one standard — Structure · Health · Temperament — and match each puppy to the home it is going to."
         />
-        <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {steps.map((s, i) => (
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          {buyerTypes.map((t, i) => (
             <Reveal
-              key={s.title}
+              key={t.eyebrow}
               delay={i * 0.08}
-              className="flex flex-col gap-3 rounded-2xl border border-white/5 bg-ink-900 p-6"
+              className="flex flex-col gap-4 rounded-2xl border border-white/5 bg-ink-900 p-8"
             >
-              <span className="font-display text-4xl text-gold/30">
-                0{i + 1}
-              </span>
-              <h3 className="text-xl font-light">{s.title}</h3>
-              <p className="text-sm leading-relaxed text-bone-muted">{s.body}</p>
+              <span className="eyebrow">{t.eyebrow}</span>
+              <h3 className="text-2xl font-light">{t.title}</h3>
+              <p className="text-sm leading-relaxed text-bone-muted">{t.body}</p>
+              <div className="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-2">
+                {t.links.map((l) => (
+                  <Link
+                    key={l.href}
+                    href={l.href}
+                    className="inline-flex items-center gap-2 text-sm text-gold hover:text-bone"
+                  >
+                    {l.label}
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </Link>
+                ))}
+              </div>
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      {/* Nationwide */}
+      <section className="border-y border-white/5 bg-ink-800/30 py-20 lg:py-28">
+        <div className="container-site max-w-3xl">
+          <SectionHeading
+            eyebrow="Anywhere in Kenya"
+            title="Buying from outside Nairobi"
+          />
+          <div className="mt-8 space-y-4 text-base leading-relaxed text-bone-muted">
+            <p>
+              Families come to us from across Kenya. You can see the puppies
+              and their mother on a live video call before any payment, and
+              visit our kennel in Ruaka by appointment when you&apos;re ready.
+              For a reserved puppy that is old enough to travel, we can arrange
+              safe ground transport within Kenya, with the full document pack
+              travelling with the puppy.
+            </p>
+            <p>
+              Visiting in person? Our page on{" "}
+              <Link
+                href="/german-shepherd-puppies-nairobi"
+                className="text-gold underline decoration-gold/30 underline-offset-2 hover:decoration-gold"
+              >
+                German Shepherd puppies near Nairobi
+              </Link>{" "}
+              covers appointments, the enquiry process and the documents that
+              come home with every puppy. Buying from Tanzania or elsewhere in
+              the region? See{" "}
+              <Link
+                href="/blog/german-shepherd-puppies-east-africa"
+                className="text-gold underline decoration-gold/30 underline-offset-2 hover:decoration-gold"
+              >
+                buying from East Africa
+              </Link>
+              .
+            </p>
+          </div>
         </div>
       </section>
 
@@ -193,10 +280,6 @@ export default function GermanShepherdPuppiesKenyaPage() {
                 ? { label: "See available puppies", href: "/available-puppies" }
                 : { label: "Join the puppy waiting list", href: "/available-puppies#waiting-list" },
               { label: "Meet our dogs", href: "/our-dogs" },
-              {
-                label: "Visiting us near Nairobi",
-                href: "/german-shepherd-puppies-nairobi",
-              },
               {
                 label: "German Shepherd price guide for Kenya",
                 href: "/blog/german-shepherd-price-kenya",

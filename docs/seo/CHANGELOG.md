@@ -27,6 +27,15 @@ can't be separated.
 
 Source export: `https___citadelk9s.com_-Performance-on-Search-2026-11-29.xlsx`.
 
+## Standing owner decisions (29 Nov 2026)
+
+1. **No public puppy prices anywhere** — copy, metadata, FAQs or structured
+   data. Use: "Contact Citadel K9s for individual puppy pricing and
+   availability." Explaining what determines a puppy's value is fine.
+2. No new breeding-dog profiles until real photographs and documentation exist.
+3. Position for both premium show-line enthusiasts and family-companion buyers.
+   Brand: Structure · Health · Temperament.
+
 ## Changes
 
 | Date | Page | Change | Metric to watch | Review after |
@@ -39,8 +48,27 @@ Source export: `https___citadelk9s.com_-Performance-on-Search-2026-11-29.xlsx`.
 | 2026-11-29 | / (homepage) | Hero CTA "View Available Puppy" → "Join the Waiting List" while no puppies are listed; pillar tile likewise; new "Guides for buyers" link section. **Title unchanged.** | WhatsApp/waiting-list enquiries | 2026-12-27 |
 | 2026-11-29 | All blog posts | End CTA is availability-aware; "Continue reading" uses curated → same-category → newest | Pages per session (Vercel Analytics) | — |
 
+### Phase 2 — built 29 Nov 2026, NOT yet deployed (awaiting owner approval)
+
+"D" = the deploy date. Fill it in when this ships; every review is D + 28 days.
+
+| Date | Page | Change | Metric to watch | Review after |
+|---|---|---|---|---|
+| D | /blog/german-shepherd-price-kenya | **Forced by price policy — supersedes the 29 Nov title test.** Title back to the control "German Shepherd Puppy Price in Kenya (2026 Guide)" · description no longer states a range · H1 "…What You're Really Paying For" · price table → relative tiers (Lowest → Highest) · every puppy figure removed · "Kenyan shillings" answer → "Why doesn't Citadel K9s publish puppy prices?" · vet-treatment costs kept (not puppy prices) | Clicks, impressions and position for "price" / "how much" queries (base 95 / 6,207 / 5.38). **Expect a drop risk:** the page no longer gives the number those queries ask for | D + 28 |
+| D | /german-shepherd-puppies-nairobi | Description: "Pups from KSh 80,000; waiting list open." → "Waiting list open — enquire on WhatsApp." · 2 FAQ answers without prices. **Title unchanged** — but the description changed mid-test, so the 29 Nov title-test window restarts at D | CTR (base 2.12%), pos (base 9.06) | D + 28 (was 2026-12-27) |
+| D | /german-shepherd-puppies-kenya | Content restructure for national intent: replaced "What you take home" + "How to reserve" (duplicated on the Nairobi page) with "Five checks for any breeder", "Family companion or show-line enthusiast?", "Buying from outside Nairobi" · FAQ price answer without figures. **Title + description unchanged** | Pos (base 10.88), impressions | D + 28 |
+| D | /blog/german-shepherd-colours-kenya | **Content only:** "German Shepherd colour names at a glance" table (9 colours, show-ring status) · `updated` 2026-11-29. Title unchanged | Pos (base 12.26), "colours name" / "rare colours" queries | D + 28 |
+| D | /blog/sable-german-shepherd-kenya | **Title only:** "Sable German Shepherd in Kenya (Colour Guide)" → "Sable German Shepherd: Colour, Genetics & Types" | CTR (base 0.70%; "sable german shepherd" 1 click / 128 impr at pos 5.2) | D + 28 |
+| D | /blog/german-shepherd-vs-boerboel-kenya | **Title only:** "German Shepherd vs Boerboel (Kenya Guide)" → "Boerboel vs German Shepherd: Which Is Right for You?" | CTR (base 0 clicks / 374 impr, pos 6.6) | D + 28 |
+| D | /faq | Accordion keeps collapsed answers in the DOM — 15 of 20 FAQPage answers were previously absent from the HTML (schema-compliance fix). No copy change | FAQ page impressions | D + 28 |
+| D | Cheap-puppies, Alsatian, solid-black posts; /faq; AvailabilityPanel; puppy detail template | Puppy price figures and promises of a "price breakdown" removed; puppy detail pages never show a price or emit Product/Offer schema | — (policy compliance) | — |
+| D | /our-dogs | "More profiles in preparation" panel + documented-only `line` field (Show line / Working line). No new profiles | — | — |
+| D | Site-wide | Enquiry tracking: `WhatsApp Click`, `Waiting List Submit`, `Contact Form Submit`, `Newsletter Submit` events (path + placement only) · WhatsApp messages end with "(Sent from citadelk9s.com/<page>)" | Enquiries by source page | Monthly |
+
 ## Enquiry tracking
 
-Enquiries go to WhatsApp, which Search Console can't see. Until event tracking
-exists, log each new WhatsApp enquiry with the page it came from (the pre-filled
-message tells you: Nairobi page messages say "I'm in Nairobi").
+From Phase 2, every WhatsApp enquiry from the site ends with
+"(Sent from citadelk9s.com/<page>)", so the source page is in the chat itself.
+Record each enquiry in `docs/seo/enquiry-log-template.csv` (no names or phone
+numbers). Vercel Analytics → Events shows click/submit counts **if** the plan
+includes custom events (Pro or above); on Hobby the tag + log is the record.

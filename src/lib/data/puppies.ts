@@ -31,7 +31,6 @@ export const PUPPY_TEMPLATE: Puppy = {
   dob: null, // EDIT e.g. "2026-05-02"
   color: null, // EDIT e.g. "Black & Red"
   status: "Available",
-  price: "On request",
   temperament:
     "Confident and people-focused, raised underfoot with daily handling. Ask us on WhatsApp and we'll describe them honestly.",
   description:

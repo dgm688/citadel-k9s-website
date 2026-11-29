@@ -103,6 +103,12 @@ export default async function DogPage({
                   <dt className="text-xs uppercase tracking-wide2 text-bone-faint">Sex</dt>
                   <dd className="mt-1 text-bone">{dog.sex}</dd>
                 </div>
+                {dog.line && (
+                  <div>
+                    <dt className="text-xs uppercase tracking-wide2 text-bone-faint">Line</dt>
+                    <dd className="mt-1 text-bone">{dog.line}</dd>
+                  </div>
+                )}
                 {dog.color && (
                   <div>
                     <dt className="text-xs uppercase tracking-wide2 text-bone-faint">Colour</dt>

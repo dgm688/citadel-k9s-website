@@ -5,6 +5,7 @@ import { Field, inputBase } from "./Field";
 import { Button } from "@/components/ui/Button";
 import { Check, WhatsApp } from "@/components/ui/Icons";
 import { whatsappLink } from "@/lib/site";
+import { trackEnquiry, withSourceTag } from "@/lib/tracking";
 import { validators } from "@/lib/leads";
 
 type Status = "idle" | "sent";
@@ -56,7 +57,8 @@ export function ContactForm() {
       return;
     }
     // Open WhatsApp with the enquiry pre-filled (direct user gesture — no await).
-    window.open(enquiryWhatsApp, "_blank", "noopener,noreferrer");
+    trackEnquiry("Contact Form Submit");
+    window.open(withSourceTag(enquiryWhatsApp), "_blank", "noopener,noreferrer");
     setStatus("sent");
   }
 

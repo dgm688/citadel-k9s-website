@@ -26,6 +26,7 @@ export function WhatsAppFab() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Citadel K9s on WhatsApp"
+      data-cta="floating-button"
       className={`fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500 px-4 py-3 text-ink shadow-luxe transition-all duration-500 hover:bg-emerald-400 sm:bottom-7 sm:right-7 ${
         visible
           ? "translate-y-0 opacity-100"

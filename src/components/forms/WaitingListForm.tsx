@@ -5,6 +5,7 @@ import { Field, inputBase } from "./Field";
 import { Button } from "@/components/ui/Button";
 import { Check, WhatsApp } from "@/components/ui/Icons";
 import { whatsappLink } from "@/lib/site";
+import { trackEnquiry, withSourceTag } from "@/lib/tracking";
 import { validators } from "@/lib/leads";
 
 type Status = "idle" | "sent";
@@ -50,7 +51,8 @@ export function WaitingListForm({ puppyName }: { puppyName?: string }) {
       setStatus("sent");
       return;
     }
-    window.open(enquiryWhatsApp, "_blank", "noopener,noreferrer");
+    trackEnquiry("Waiting List Submit");
+    window.open(withSourceTag(enquiryWhatsApp), "_blank", "noopener,noreferrer");
     setStatus("sent");
   }
 

@@ -27,6 +27,9 @@ export interface Dog {
   color?: string;
   description: string;
   bloodline?: string;
+  /** Line type — set ONLY when the pedigree documents it. Left unset, it is
+   *  simply not shown; never inferred from looks or colour. */
+  line?: "Show line" | "Working line" | "Mixed lines";
   pedigree?: { sire: string; dam: string; kennel?: string };
   health?: string[];
   achievements?: string[];
@@ -46,6 +49,8 @@ export interface Puppy {
   dob: string | null;
   color: string | null;
   status: "Available" | "Reserved" | "Sold";
+  /** Not displayed or marked up: puppy prices are never published (owner
+   *  policy, Nov 2026) — pricing is quoted per puppy on enquiry. */
   price?: string;
   temperament: string;
   description: string;

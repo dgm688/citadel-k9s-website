@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import type { Faq } from "@/lib/types";
 import { ChevronDown } from "@/components/ui/Icons";
 
@@ -30,19 +30,18 @@ export function Accordion({ items }: { items: Faq[] }) {
                 />
               </button>
             </h3>
-            <AnimatePresence initial={false}>
-              {isOpen && (
-                <motion.div
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-                  className="overflow-hidden"
-                >
-                  <p className="max-w-3xl pb-6 text-bone-muted">{item.answer}</p>
-                </motion.div>
-              )}
-            </AnimatePresence>
+            {/* Answers stay in the DOM when collapsed (height 0) so the
+                FAQPage schema only ever describes text that is on the page. */}
+            <motion.div
+              initial={false}
+              animate={isOpen ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
+              transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+              className="overflow-hidden"
+              aria-hidden={!isOpen}
+              inert={!isOpen}
+            >
+              <p className="max-w-3xl pb-6 text-bone-muted">{item.answer}</p>
+            </motion.div>
           </div>
         );
       })}

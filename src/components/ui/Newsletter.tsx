@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { WhatsApp, Check } from "@/components/ui/Icons";
 import { whatsappLink } from "@/lib/site";
+import { trackEnquiry, withSourceTag } from "@/lib/tracking";
 import { validators } from "@/lib/leads";
 
 type Status = "idle" | "sent";
@@ -33,7 +34,8 @@ export function Newsletter() {
       setStatus("sent");
       return;
     }
-    window.open(joinWhatsApp, "_blank", "noopener,noreferrer");
+    trackEnquiry("Newsletter Submit");
+    window.open(withSourceTag(joinWhatsApp), "_blank", "noopener,noreferrer");
     setStatus("sent");
   }
 

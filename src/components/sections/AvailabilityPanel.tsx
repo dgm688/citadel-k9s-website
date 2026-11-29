@@ -31,8 +31,10 @@ export function AvailabilityPanel({ whatsappMessage }: AvailabilityPanelProps) {
             {HAS_AVAILABLE_PUPPIES
               ? "Every listed puppy is vet-checked, vaccinated on schedule and documented. Ask us anything before you commit."
               : "Our litters are small, planned and reserved quickly, so puppies go to families on our waiting list first. Tell us what you're looking for and we'll be in touch personally about the next litter."}{" "}
-            Puppies start from around KSh 80,000, with vet check, vaccination
-            and deworming records, microchip details and EAKC paperwork included.
+            {/* No public prices (owner policy) — pricing is quoted per puppy. */}
+            Contact Citadel K9s for individual puppy pricing and availability.
+            Every puppy goes home with a vet check, vaccination and deworming
+            records, microchip details and EAKC paperwork.
           </p>
         </div>
         <div className="flex shrink-0 flex-col gap-3 sm:flex-row lg:flex-col">
@@ -41,6 +43,7 @@ export function AvailabilityPanel({ whatsappMessage }: AvailabilityPanelProps) {
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-primary justify-center"
+            data-cta="availability-panel"
           >
             <WhatsApp className="h-4 w-4" />
             Chat on WhatsApp

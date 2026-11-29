@@ -26,6 +26,9 @@ export function DogCard({ dog }: { dog: Dog }) {
           )}
         </div>
         <h3 className="text-2xl font-light">{dog.name}</h3>
+        {dog.line && (
+          <p className="text-xs uppercase tracking-wide2 text-bone-faint">{dog.line}</p>
+        )}
         {dog.titles && (
           <p className="text-xs uppercase tracking-wide2 text-gold/80">
             {dog.titles}
