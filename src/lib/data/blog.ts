@@ -1034,7 +1034,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "At Citadel K9s, our puppies are raised on a proper, age-appropriate diet and go home with clear feeding guidance so you can carry the routine forward without guesswork. See who's currently available on our [available puppies](/available-puppies) page.",
+        text: "At Citadel K9s, our puppies are raised on a proper, age-appropriate diet and go home with clear feeding guidance so you can carry the routine forward without guesswork. Check current availability and the waiting list on our [available puppies](/available-puppies) page.",
       },
     ],
   },
@@ -1341,7 +1341,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "About Citadel K9s" },
       {
         type: "p",
-        text: "Citadel K9s is a registered German Shepherd breeder based in Ruaka, Kiambu, just outside Nairobi. We specialise in one breed on purpose: our breeding dogs are EAKC-registered and hip-scored under the EAKC / KESCAVA scheme, our puppies are raised in-home and vet-checked, and every one leaves with its records and our ongoing support. We welcome serious buyers to visit and meet our dogs in person — the surest way to know a breeder is real. You can meet the parents behind our puppies on our [Our Dogs](/our-dogs) page and see who is currently available on our [available puppies](/available-puppies) page.",
+        text: "Citadel K9s is a registered German Shepherd breeder based in Ruaka, Kiambu, just outside Nairobi. We specialise in one breed on purpose: our breeding dogs are EAKC-registered and hip-scored under the EAKC / KESCAVA scheme, our puppies are raised in-home and vet-checked, and every one leaves with its records and our ongoing support. We welcome serious buyers to visit and meet our dogs in person — the surest way to know a breeder is real. You can meet the parents behind our puppies on our [Our Dogs](/our-dogs) page and check current availability and the waiting list on our [available puppies](/available-puppies) page.",
       },
       {
         type: "note",
@@ -1534,7 +1534,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "Solid black German Shepherds at Citadel K9s" },
       {
         type: "p",
-        text: "Citadel K9s is one of the few breeders in Kenya producing solid black German Shepherds from health-tested, EAKC-registered lines. Our breeding dogs are hip-scored under the EAKC / KESCAVA scheme, microchipped and registered with full pedigree, and our puppies are raised in-home, vet-checked and vaccinated before they leave. Because solid blacks are so rare, availability is very limited and they are usually reserved quickly — so the best way to secure one is to join our waiting list early and tell us the colour and coat you are hoping for. You can meet the parents behind our puppies on our [Our Dogs](/our-dogs) page, including [our dam, Desouza Wren](/our-dogs/desouza-wren), and see who is currently available on our [available puppies](/available-puppies) page.",
+        text: "Citadel K9s breeds solid black German Shepherds from health-tested, EAKC-registered lines. Our breeding dogs are hip-scored under the EAKC / KESCAVA scheme, microchipped and registered with full pedigree, and our puppies are raised in-home, vet-checked and vaccinated before they leave. Because solid blacks are so rare, availability is very limited and they are usually reserved quickly — so the best way to secure one is to join our waiting list early and tell us the colour and coat you are hoping for. You can meet the parents behind our puppies on our [Our Dogs](/our-dogs) page, including [our dam, Desouza Wren](/our-dogs/desouza-wren), and check current availability and the waiting list on our [available puppies](/available-puppies) page.",
       },
       {
         type: "note",

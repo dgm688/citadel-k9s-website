@@ -63,6 +63,7 @@ Source export: `https___citadelk9s.com_-Performance-on-Search-2026-11-29.xlsx`.
 | D | /faq | Accordion keeps collapsed answers in the DOM — 15 of 20 FAQPage answers were previously absent from the HTML (schema-compliance fix). No copy change | FAQ page impressions | D + 28 |
 | D | Cheap-puppies, Alsatian, solid-black posts; /faq; AvailabilityPanel; puppy detail template | Puppy price figures and promises of a "price breakdown" removed; puppy detail pages never show a price or emit Product/Offer schema | — (policy compliance) | — |
 | D | /our-dogs | "More profiles in preparation" panel + documented-only `line` field (Show line / Working line). No new profiles | — | — |
+| D | Solid-black, feeding-guide, dog-breeders posts; /our-dogs description | Unevidenced claims removed: "one of the few breeders in Kenya producing solid black" → "breeds solid black…"; "see who is currently available" (×3) → "check current availability and the waiting list"; Our Dogs description no longer mentions sires or "black and red lines" | — (accuracy) | — |
 | D | Site-wide | Enquiry tracking: `WhatsApp Click`, `Waiting List Submit`, `Contact Form Submit`, `Newsletter Submit` events (path + placement only) · WhatsApp messages end with "(Sent from citadelk9s.com/<page>)" | Enquiries by source page | Monthly |
 
 ## Enquiry tracking

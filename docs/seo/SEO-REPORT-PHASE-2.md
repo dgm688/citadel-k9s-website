@@ -134,11 +134,10 @@ to 27 Dec).
    the owner, not something to do quietly.
 2. The Nairobi title test's window restarts at deploy because its description
    had to change.
-3. Pre-existing claim to review (unchanged): the solid-black post says
-   Citadel K9s is "one of the few breeders in Kenya producing solid black German
-   Shepherds" — a comparative claim we can't evidence. Suggest softening.
-4. The Our Dogs metadata mentions "sires" and "black and red lines" while one
-   black-and-tan dam is published — worth aligning when more profiles go live.
+3. Resolved in this phase: the solid-black post's "one of the few breeders in
+   Kenya" claim is now "Citadel K9s breeds solid black German Shepherds…";
+   three posts no longer say "see who is currently available"; the Our Dogs
+   description no longer mentions sires or "black and red lines".
 
 ## 7. Next steps
 

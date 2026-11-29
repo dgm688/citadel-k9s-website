@@ -16,7 +16,7 @@ export const metadata: Metadata = pageMeta({
     ? "Our German Shepherds — Long-Coat & Health-Tested"
     : "Our German Shepherd Dogs — Profiles in Preparation",
   description: HAS_DOGS
-    ? "Meet the German Shepherd sires and dams behind Citadel K9s in Kenya — long-coat black and red lines bred for structure, health and temperament. Visit by appointment."
+    ? "Meet the German Shepherds behind Citadel K9s in Kenya — long-coat, EAKC-registered and hip scored, bred for structure, health and temperament. Visit by appointment."
     : "The German Shepherd sires and dams behind Citadel K9s in Kenya — individual profiles are in preparation. Meet our dogs in person, by appointment, near Nairobi.",
   path: "/our-dogs",
 });
