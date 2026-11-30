@@ -1,7 +1,7 @@
 # Blog content pack: audit and implementation (30 Nov 2026)
 
 Source: "Citadel K9s — SEO Blog Content & Claude Implementation Pack" (30 Nov 2026).
-Branch: `blog-children-article`. **Not deployed.** Deploy needs owner approval.
+Branch: `blog-children-article`. **Deployed 2026-11-30** (owner approved).
 GSC figures are from the 27 Aug – 26 Nov 2026 export (the Phase 2 baseline).
 
 ## Duplicate check: 7 of the 8 proposed articles already exist
@@ -46,8 +46,7 @@ the eight do, so only one new URL was created.
      aggression"), /blog/security-dogs-for-sale-kenya, the
      Kenyan-homes, vaccination, training, size and exercise guides,
      /german-shepherd-breeder-kenya, and /available-puppies#waiting-list.
-   - **Date:** `date: 2026-11-30`. If deployed later, set it to the actual
-     deploy date first.
+   - **Date:** `date: 2026-11-30`, the deploy date.
 2. **Links back to the new article**, plus a guardrail fix, in two existing posts:
    - **What changed:** the children answers in
      /blog/are-german-shepherds-aggressive-kenya and
