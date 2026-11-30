@@ -7,6 +7,145 @@ import type { BlogPost } from "@/lib/types";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "german-shepherds-with-children-kenya",
+    title: "German Shepherds and Children: Building a Safe Family Relationship",
+    metaTitle: "German Shepherds and Children: Kenyan Family Guide",
+    excerpt:
+      "Can a German Shepherd live with children? Learn about supervision, socialisation, training, boundaries and choosing a dog for your family.",
+    category: "Breed Education",
+    date: "2026-11-30",
+    readingTime: "5 min read",
+    author: "Citadel K9s",
+    cover: {
+      src: "/images/gallery/adult-indoor.jpg",
+      alt: "A long-coat German Shepherd lying calmly on the living-room floor of a home",
+      label: "Breed Education",
+    },
+    related: [
+      "are-german-shepherds-aggressive-kenya",
+      "german-shepherd-temperament-kenya",
+      "are-german-shepherds-good-for-kenyan-homes",
+    ],
+    body: [
+      {
+        type: "p",
+        text: "Can a German Shepherd live safely with children? Many do, and become devoted family companions. But no breed is automatically safe with every child in every situation. A good relationship is built on four things: choosing a dog with a suitable temperament, adult supervision, consistent training, and respect for the dog's needs as well as the child's.",
+      },
+      {
+        type: "p",
+        text: "German Shepherds are intelligent, loyal and closely attached to their people, which is why so many Kenyan families want one. They are also large, strong and energetic, and a puppy grows into a powerful adult within its first year. This guide covers how to prepare, the rules that keep children and dogs safe together, and how to decide honestly whether the breed suits your household.",
+      },
+      {
+        type: "h2",
+        text: "A German Shepherd as a family companion",
+      },
+      {
+        type: "p",
+        text: "A well-adjusted German Shepherd can be a rewarding member of a family. The qualities that make the breed appealing, its intelligence, energy and attachment to its people, also create responsibilities. A Shepherd needs daily exercise, mental stimulation, rest, consistent training and veterinary care, and it needs to be part of family life. A dog left alone in the compound all day is not a family dog, however large the compound. Our guide to whether [German Shepherds are good for Kenyan homes](/blog/are-german-shepherds-good-for-kenyan-homes) covers the wider commitment.",
+      },
+      {
+        type: "h2",
+        text: "Choose for temperament and suitability",
+      },
+      {
+        type: "p",
+        text: "Don't choose a puppy because it looks the boldest, the biggest or the most protective. Ask the breeder about the parents' temperaments, how each puppy is developing, and how they match puppies to homes. A good breeder will want to know your family's experience with dogs, your routine and your children's ages, and will tell you honestly if a particular puppy isn't the right fit. Be cautious of anyone who promises that a puppy will automatically become a guard dog, or that it will never react to a child. Our guide to [German Shepherd temperament and aggression](/blog/are-german-shepherds-aggressive-kenya) explains what shapes a dog's behaviour.",
+      },
+      {
+        type: "h2",
+        text: "Teach children how to behave around dogs",
+      },
+      {
+        type: "p",
+        text: "Children should learn a few simple rules from the first day. They work best when every adult in the home, including house help and visiting relatives, follows them too.",
+      },
+      {
+        type: "table",
+        headers: ["Rule for children", "Why it matters"],
+        rows: [
+          ["Never disturb a dog that is eating, sleeping or resting", "A startled or guarded dog may react before it thinks"],
+          ["No climbing on, pulling, hitting or chasing the dog", "Even a patient dog has limits, and play can escalate quickly"],
+          ["Never take toys or food from the dog's mouth", "Ask an adult; practise swaps with rewards, never by force"],
+          ["Let the dog come to you instead of forcing contact", "A dog that chooses to approach is more relaxed"],
+          ["Notice when the dog wants space and walk away", "Turning away, lip-licking, yawning or stiffening are early signals"],
+          ["Always have an adult present", "Adults can read the dog and step in early"],
+        ],
+      },
+      {
+        type: "note",
+        text: "Never leave a young child alone with any dog, whatever its breed or size and however well you know it. Supervision is not a sign of distrust in your dog. It protects both the child and the dog.",
+      },
+      {
+        type: "h2",
+        text: "Give the dog a safe place",
+      },
+      {
+        type: "p",
+        text: "Every dog needs a quiet place where it can rest without being followed or disturbed. That might be a crate (introduced positively), a bed behind a baby gate, or a separate room. Teach children that the dog's resting place is off-limits. A dog that can move away from noise and activity is far less likely to feel trapped or overwhelmed.",
+      },
+      {
+        type: "h2",
+        text: "Socialisation and training",
+      },
+      {
+        type: "p",
+        text: "Introduce your puppy gradually and positively to household sounds, visitors, gentle handling, different surfaces and everyday routines, including the people who come through your gate. Match socialisation to your puppy's age and vaccination status, and ask your vet how to balance disease prevention with safe new experiences; our [vaccination and deworming schedule](/blog/german-shepherd-puppy-vaccination-deworming-schedule-kenya) explains the timing. Use reward-based training and clear household rules, and let adults lead it. A child should never be expected to manage a powerful adolescent dog. Our guide to [training a German Shepherd puppy in Kenya](/blog/how-to-train-a-german-shepherd-puppy-kenya) covers the foundations.",
+      },
+      {
+        type: "h2",
+        text: "Plan for the dog's adult size and energy",
+      },
+      {
+        type: "p",
+        text: "A German Shepherd puppy grows into a strong, athletic adult. Make sure the adults in your household can handle the dog on a lead, provide daily activity and keep training consistent. Our guides to [how big German Shepherds get](/blog/how-big-do-german-shepherds-get-kenya) and [German Shepherd exercise needs](/blog/german-shepherd-exercise-needs-kenya) give you realistic expectations. Plan ahead too for holidays, vet visits, grooming and changes in family routine, such as a new baby.",
+      },
+      {
+        type: "h2",
+        text: "Is a German Shepherd right for your family?",
+      },
+      {
+        type: "p",
+        text: "It depends on your time, experience, home and willingness to train. If your family wants a dog but cannot offer daily engagement right now, waiting may be the kinder choice. If you are ready to invest in training and responsible care, a German Shepherd can be a wonderful companion. If security is part of your reason, keep your expectations realistic: our guide to [security dogs in Kenya](/blog/security-dogs-for-sale-kenya) explains what a family guardian can and cannot be.",
+      },
+      {
+        type: "h2",
+        text: "Are German Shepherds good with children?",
+      },
+      {
+        type: "p",
+        text: "Many German Shepherds live happily with children. Individual temperament, early experiences, training and adult supervision all matter. No dog should be left unsupervised with a young child.",
+      },
+      {
+        type: "h2",
+        text: "Can a German Shepherd puppy be raised around toddlers?",
+      },
+      {
+        type: "p",
+        text: "Yes, but it takes close adult supervision, safe separation when needed (gates, a crate or a separate room), and teaching both the puppy and the child appropriate boundaries. Puppies nip and jump while they learn, so manage those moments rather than expecting a toddler to.",
+      },
+      {
+        type: "h2",
+        text: "Should children train the family German Shepherd?",
+      },
+      {
+        type: "p",
+        text: "No. Adults should lead the training. Children can join in simple, supervised activities, such as asking for a sit before a reward, once both the dog and the child are ready.",
+      },
+      {
+        type: "h2",
+        text: "Are German Shepherds naturally protective of children?",
+      },
+      {
+        type: "p",
+        text: "Don't rely on any dog to protect a child. Aim for a stable, well-socialised companion, and keep responsibility for supervision and training with the adults in the household.",
+      },
+      {
+        type: "p",
+        text: "At Citadel K9s, temperament is at the heart of how we breed and raise our dogs, and we would rather have an honest conversation about whether a German Shepherd suits your household than make a quick match. Read about [our approach as a German Shepherd breeder in Kenya](/german-shepherd-breeder-kenya), or [check current availability and the waiting list](/available-puppies#waiting-list) and tell us about your home and what you hope for in a companion.",
+      },
+    ],
+  },
+  {
     slug: "eakc-registration-german-shepherd-kenya",
     title: "How to Register a German Shepherd with the EAKC in Kenya",
     metaTitle: "EAKC Dog Registration in Kenya (GSD Guide)",
@@ -331,7 +470,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "Are German Shepherds good with children and families?" },
       {
         type: "p",
-        text: "A well-bred, well-socialised German Shepherd is an excellent family dog — patient and gentle with its own children and naturally watchful over them. As with any dog, young children should be supervised and taught to treat the dog with respect. Raised properly, Shepherds are among the most trustworthy family companions there are; see [are German Shepherds good for Kenyan homes](/blog/are-german-shepherds-good-for-kenyan-homes).",
+        text: "A well-bred, well-socialised German Shepherd can be an excellent family dog — patient and gentle with its own children. As with any dog, young children should be supervised and taught to treat the dog with respect, and no dog should be left alone with a young child. See our guide to [German Shepherds and children](/blog/german-shepherds-with-children-kenya) for the household rules that keep both safe.",
       },
       { type: "h2", text: "How intelligent and trainable are German Shepherds?" },
       {
@@ -953,7 +1092,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "Are German Shepherds safe with children?" },
       {
         type: "p",
-        text: "A well-bred, well-socialised German Shepherd is an excellent family dog — patient, gentle and devoted to its own children, and naturally watchful over them. As with any dog of any breed, young children should be supervised, taught to treat the dog respectfully, and never left unsupervised with any dog. Raised properly, Shepherds are among the most trustworthy family companions there are. For more on living with the breed here, see [are German Shepherds good for Kenyan homes](/blog/are-german-shepherds-good-for-kenyan-homes).",
+        text: "A well-bred, well-socialised German Shepherd can be an excellent family dog — patient, gentle and devoted to its own children. As with any dog of any breed, young children should be supervised, taught to treat the dog respectfully, and never left unsupervised with any dog; individual temperament, training and supervision matter more than the breed. Our guide to [German Shepherds and children](/blog/german-shepherds-with-children-kenya) covers the household rules and preparation, and for more on living with the breed here, see [are German Shepherds good for Kenyan homes](/blog/are-german-shepherds-good-for-kenyan-homes).",
       },
       { type: "h2", text: "How to raise a stable, non-aggressive German Shepherd" },
       {

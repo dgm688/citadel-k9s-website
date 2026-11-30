@@ -66,6 +66,16 @@ Deployed 2026-11-29; every review below is on or after **2026-12-27**.
 | 2026-11-29 | Solid-black, feeding-guide, dog-breeders posts; /our-dogs description | Unevidenced claims removed: "one of the few breeders in Kenya producing solid black" → "breeds solid black…"; "see who is currently available" (×3) → "check current availability and the waiting list"; Our Dogs description no longer mentions sires or "black and red lines" | — (accuracy) | — |
 | 2026-11-29 | Site-wide | Enquiry tracking: `WhatsApp Click`, `Waiting List Submit`, `Contact Form Submit`, `Newsletter Submit` events (path + placement only) · WhatsApp messages end with "(Sent from citadelk9s.com/<page>)" | Enquiries by source page | Monthly |
 
+### Blog content pack — built 2026-11-30, NOT deployed (awaiting approval)
+
+Branch `blog-children-article`. Full audit: `docs/seo/BLOG-CONTENT-PLAN-2026-11-30.md`
+(7 of 8 proposed articles already exist and were not duplicated).
+
+| Date | Page | Change | Metric to watch | Review after |
+|---|---|---|---|---|
+| D | /blog/german-shepherds-with-children-kenya | **New article** (pack Article 5). FAQPage from visible Q&As | Impressions/queries for "german shepherd with children / good with kids / family dog" | D + 28 |
+| D | /blog/are-german-shepherds-aggressive-kenya, /blog/german-shepherd-temperament-kenya | Children answer links to the new post; "among the most trustworthy family companions there are" and "naturally watchful over them" removed, "is" → "can be" an excellent family dog. Titles unchanged | — (accuracy, internal links) | — |
+
 ## Enquiry tracking
 
 From Phase 2, every WhatsApp enquiry from the site ends with
