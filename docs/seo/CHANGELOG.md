@@ -76,6 +76,12 @@ Branch `blog-children-article`. Full audit: `docs/seo/BLOG-CONTENT-PLAN-2026-11-
 | 2026-11-30 | /blog/german-shepherds-with-children-kenya | **New article** (pack Article 5). FAQPage from visible Q&As | Impressions/queries for "german shepherd with children / good with kids / family dog" | 2026-12-28 |
 | 2026-11-30 | /blog/are-german-shepherds-aggressive-kenya, /blog/german-shepherd-temperament-kenya | Children answer links to the new post; "among the most trustworthy family companions there are" and "naturally watchful over them" removed, "is" → "can be" an excellent family dog. Titles unchanged | — (accuracy, internal links) | — |
 
+### Long-coat post expansion — built 2026-11-30, NOT deployed (awaiting approval)
+
+| Date | Page | Change | Metric to watch | Review after |
+|---|---|---|---|---|
+| D | /blog/long-coat-vs-stock-coat-german-shepherds | **Content only** (pack week 2): 256 → ~1,000 words. Stock-coat / long-coat definitions (FCI varieties since 2010), "bush coat" / "long stock coat" explained, recessive inheritance, comparison table, Kenya care, purebred + temperament answers, links to coat-care, temperament, EAKC, sable, white, Our Dogs and waiting list · removed "slightly easier in heat" (coat length doesn't decide heat tolerance) · `updated` 2026-11-30 · 8 FAQ pairs. **Title and description unchanged** | Pos (base 7.86), CTR (base 0.40%, 1 / 249), "stock coat" / "bush coat" / "long coat" queries | D + 28 |
+
 ## Enquiry tracking
 
 From Phase 2, every WhatsApp enquiry from the site ends with

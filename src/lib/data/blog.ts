@@ -2653,32 +2653,117 @@ export const BLOG_POSTS: BlogPost[] = [
       "The coat affects grooming, heat comfort and looks — not temperament. What Kenyan owners should know before choosing.",
     category: "Breed Education",
     date: "2026-05-05",
-    readingTime: "4 min read",
+    updated: "2026-11-30",
+    readingTime: "5 min read",
     author: "Citadel K9s",
     cover: {
       src: "/images/gallery/adult-portrait-1.jpg",
       alt: "A richly coated long-coat German Shepherd in a garden",
       label: "Coat Types",
     },
+    related: [
+      "german-shepherd-coat-care-kenya-ticks-heat-shedding",
+      "german-shepherd-colours-kenya",
+      "german-shepherd-temperament-kenya",
+    ],
     body: [
       {
         type: "p",
-        text: "German Shepherds come in two recognised coat types: the classic stock coat (short, dense, weather-resistant) and the long coat, with feathering on the ears, legs and tail. Both shed. Both are the same dog underneath. (If you're wondering about puppy ears, see our guide to [when German Shepherd ears stand up](/blog/german-shepherd-ears-standing-up-kenya).)",
+        text: "What's the difference between a long-coat and a stock-coat German Shepherd? The length of the outer coat. A stock coat is short to medium, straight and close-lying over a dense undercoat. A long coat has a longer outer coat, with feathering on the ears, the backs of the legs and the tail, again over an undercoat. Both are the same breed and both shed. Coat length tells you nothing reliable about a dog's temperament, health or working ability.",
       },
-      { type: "h2", text: "Stock coat" },
       {
         type: "p",
-        text: "The practical choice: less grooming, faster drying, slightly easier in heat. The double coat insulates in both directions — never shave it.",
+        text: "Coat is often the first thing people notice about a German Shepherd, so it's a common question from Kenyan buyers. This guide explains the two coat types and the terms you'll see in adverts, such as \"bush coat\" and \"long stock coat\". It also covers why long-coat puppies can appear in a stock-coat litter, and what each coat means for grooming in our climate. (If you're wondering about puppy ears, see our guide to [when German Shepherd ears stand up](/blog/german-shepherd-ears-standing-up-kenya).)",
       },
-      { type: "h2", text: "Long coat" },
+      {
+        type: "h2",
+        text: "What is a stock coat German Shepherd?",
+      },
       {
         type: "p",
-        text: "Undeniably striking, and often slightly softer in look. Expect several grooming sessions a week and more attention after rain and mud. In most of Kenya's climate a long coat is perfectly manageable with routine care — see our [coat care guide for Kenya](/blog/german-shepherd-coat-care-kenya-ticks-heat-shedding) for the practical routine on shedding, heat and ticks.",
+        text: "\"Stock coat\" comes from the German Stockhaar and is the classic German Shepherd coat. The breed standard calls it the double coat: a straight, harsh, close-lying outer coat over a thick undercoat. The hair is a little longer around the neck and on the backs of the legs. The undercoat insulates against heat and cold and the outer coat sheds dirt and rain, so even a short-looking stock coat sheds heavily.",
       },
-      { type: "h2", text: "What coat doesn't change" },
+      {
+        type: "h2",
+        text: "What is a long-coat German Shepherd?",
+      },
       {
         type: "p",
-        text: "Temperament, trainability and health are set by breeding and rearing — not coat length. Choose the breeder first, the litter second, and the coat last.",
+        text: "A long-coat German Shepherd has a longer outer coat. It forms tufts in the ears, a ruff around the neck, feathering behind the legs (the \"trousers\") and a full, bushy tail. Under the FCI breed standard, which many kennel clubs follow, the long and harsh outer coat with undercoat has been a recognised variety alongside the stock coat since 2010. A correct long coat still has an undercoat. A long, soft coat without one counts as a fault in the standard and protects the dog less well.",
+      },
+      {
+        type: "h2",
+        text: "What does \"bush coat\" or \"long stock coat\" mean?",
+      },
+      {
+        type: "p",
+        text: "These terms are used loosely, so ask any seller exactly what they mean. \"Long stock coat\" is a direct translation of Langstockhaar, the German name for the long-coat variety, so it usually just means a long coat. \"Bush coat\" and \"plush coat\" are informal descriptions, not breed-standard or registry categories. They are often used for a stock coat that is fuller and longer than average, and sometimes for a long coat. Judge by looking at the dog and its parents, not by the label in the advert.",
+      },
+      {
+        type: "h2",
+        text: "Why can stock-coat parents have long-coat puppies?",
+      },
+      {
+        type: "p",
+        text: "Long coat is inherited as a recessive trait. A puppy needs a long-coat gene from each parent to have a long coat. Two stock-coat parents that both carry the gene can produce some long-coat puppies, and two long-coat parents produce long-coat puppies. The difference usually shows within the first weeks, as fluffier fur and tufts in the ears. The full adult coat takes a year or two to develop.",
+      },
+      {
+        type: "h2",
+        text: "Stock coat vs long coat at a glance",
+      },
+      {
+        type: "table",
+        headers: ["What differs", "Stock coat", "Long coat"],
+        rows: [
+          ["Outer coat", "Short to medium, straight, harsh and close-lying", "Longer and harsh, with a ruff around the neck"],
+          ["Feathering", "Minimal", "Tufted ears, \"trousers\" on the back legs, full tail"],
+          ["Undercoat", "Dense", "Present in a correct long coat"],
+          ["Shedding", "Heavy, all year, with seasonal peaks", "Heavy, all year, with seasonal peaks"],
+          ["Brushing", "Regular", "More frequent, especially at the feathering"],
+          ["Drying after rain or a bath", "Faster", "Slower; dry the dense areas thoroughly"],
+          ["Breed standard (FCI)", "Recognised variety", "Recognised variety (since 2010)"],
+          ["Temperament and health", "Not determined by coat", "Not determined by coat"],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Which coat is easier to care for in Kenya?",
+      },
+      {
+        type: "p",
+        text: "A stock coat is quicker to brush and dries faster after rain or a bath. A long coat needs more frequent brushing, with extra attention behind the ears, on the trousers and under the tail, where loose undercoat can mat. With either coat, dry the dog thoroughly after washing or rain, use a dog shampoo and don't over-bathe. Never shave a healthy double coat to keep a dog cool. In the heat, don't assume coat length decides how well a dog copes: give every Shepherd shade, fresh water and exercise in the cooler parts of the day. Our [coat care guide for Kenya](/blog/german-shepherd-coat-care-kenya-ticks-heat-shedding) covers shedding, heat and ticks in practice.",
+      },
+      {
+        type: "h2",
+        text: "Does coat length affect temperament or health?",
+      },
+      {
+        type: "p",
+        text: "No. A long-coat dog is not automatically calmer or more affectionate, and a stock-coat dog is not automatically more driven or a better guard. Temperament, trainability and health come from breeding, early rearing, socialisation and training. Ask about the parents' temperaments and health screening, and how the breeder raises and matches puppies. Our guide to [German Shepherd temperament](/blog/german-shepherd-temperament-kenya) explains what to look for.",
+      },
+      {
+        type: "h2",
+        text: "Is a long-coat German Shepherd purebred?",
+      },
+      {
+        type: "p",
+        text: "Yes. The long coat occurs naturally within the breed and is a recognised variety. Whether a particular dog is registered and purebred is a separate question. Check it through its registration papers and pedigree, as explained in our guide to [EAKC registration](/blog/eakc-registration-german-shepherd-kenya). Coat colour is also independent of coat length: a long coat can be black and tan, [sable](/blog/sable-german-shepherd-kenya), solid black or even [white](/blog/white-german-shepherd-kenya).",
+      },
+      {
+        type: "h2",
+        text: "Which coat should you choose?",
+      },
+      {
+        type: "p",
+        text: "Choose the breeder first, the dog second and the coat last. If you love the fuller look and are happy to brush often, a long coat may suit you. If you prefer a closer outline and a simpler grooming routine, a stock coat may suit you better. Neither coat removes the need for daily exercise, training, veterinary care and companionship.",
+      },
+      {
+        type: "note",
+        text: "Don't let coat be the reason you choose a puppy. A beautiful coat on a dog with an unsound temperament or untested parents is a poor trade. Look for health-tested parents, a stable temperament and proper records first.",
+      },
+      {
+        type: "p",
+        text: "At Citadel K9s our priorities are structure, health and temperament, whatever the coat. Our foundation dam, Queen, is a long-coat black and tan; you can meet her on [Our Dogs](/our-dogs). To plan ahead for a future litter, [check current availability and the waiting list](/available-puppies#waiting-list) and tell us what you're hoping for.",
       },
     ],
   },
